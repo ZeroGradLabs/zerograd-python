@@ -158,6 +158,8 @@ is picked on the training rows only, and every number below comes from a 20% tes
 selection. The baseline is scikit-learn's HistGradientBoosting with default settings, and regression also gets Ridge
 as a linear baseline.
 
+The datasets, each linked to its OpenML page: classification on [Australian](https://www.openml.org/d/40981), [blood-transfusion](https://www.openml.org/d/1464), [churn](https://www.openml.org/d/40701), [cmc](https://www.openml.org/d/23), [credit-g](https://www.openml.org/d/31), [diabetes](https://www.openml.org/d/37), [kc1](https://www.openml.org/d/1067), [ozone-level-8hr](https://www.openml.org/d/1487), [phoneme](https://www.openml.org/d/1489), [qsar-biodeg](https://www.openml.org/d/1494), [vehicle](https://www.openml.org/d/54), [wilt](https://www.openml.org/d/40983); regression on [bodyfat](https://www.openml.org/d/560), [cpu_act](https://www.openml.org/d/44132), [houses](https://www.openml.org/d/44138), [MiamiHousing2016](https://www.openml.org/d/44147), [sulfur](https://www.openml.org/d/44145), [wine_quality](https://www.openml.org/d/44136).
+
 | | champion against HistGradientBoosting (wins / ties / losses) |
 |---|---|
 | ROC AUC | 11 / 0 / 1 (mean 0.894 against 0.866) |
