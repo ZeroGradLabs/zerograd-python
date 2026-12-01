@@ -33,7 +33,7 @@ def test_inpriora_adapter_passes_the_checkpoint_folder(monkeypatch, tmp_path):
 
     Clf, Reg = fake("clf", LogisticRegression), fake("reg", LinearRegression)
 
-    monkeypatch.setitem(sys.modules, "inpriora", types.SimpleNamespace(InprioraClassifier=Clf, InprioraRegressor=Reg))
+    monkeypatch.setitem(sys.modules, "zerograd.models._vendor.inpriora", types.SimpleNamespace(InprioraClassifier=Clf, InprioraRegressor=Reg))
     monkeypatch.setattr(commercial, "_inpriora_dir", lambda kind: str(tmp_path / kind))
 
     rng = np.random.default_rng(0)

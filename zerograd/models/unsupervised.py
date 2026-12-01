@@ -253,11 +253,10 @@ ZEUS = register_model(ModelSpec(
 
 
 # ---------------------------------------------------------------- MatrixFormer
-# Matrix completion (Saha, Feitelberg, Choi, Dwivedi, Agarwal; arXiv 2610.06751). Its own runtime (`matrixformer`,
-# installed from the authors' GitHub) downloads the checkpoint from Tabimpute/MatrixFormer at a pinned release and
+# Matrix completion (Saha, Feitelberg, Choi, Dwivedi, Agarwal; arXiv 2610.06751). Its runtime is vendored in
+# `zerograd/models/_vendor/matrixformer` (Apache 2.0, upstream jacobf18/MatrixFormer@a8410b2) and downloads the checkpoint from Tabimpute/MatrixFormer at a pinned release and
 # checks its SHA-256. Numbers only: categories go in as codes and come back as the nearest code in the column.
 MATRIXFORMER_REPO = "Tabimpute/MatrixFormer"
-MATRIXFORMER_GIT = "git+https://github.com/jacobf18/MatrixFormer.git"
 _matrixformer_cache: dict = {}
 
 
@@ -265,7 +264,7 @@ def _matrixformer_impute(X: np.ndarray) -> np.ndarray:
     dev = device()
     model = _matrixformer_cache.get(dev)
     if model is None:
-        from matrixformer import MatrixFormer
+        from ._vendor.matrixformer import MatrixFormer
 
         # bfloat16 needs a recent NVIDIA GPU; float32 works everywhere it runs (CPU and CUDA, not MPS).
         model = MatrixFormer.from_pretrained(device=dev, precision="float32")
@@ -282,12 +281,12 @@ MATRIXFORMER = register_model(ModelSpec(
     license_url="https://huggingface.co/Tabimpute/MatrixFormer",
     source=f"huggingface.co/{MATRIXFORMER_REPO}",
     commercial=True,
-    install=f'pip install "matrixformer @ {MATRIXFORMER_GIT}"',
+    install="pip install zerograd",
     default=False,  # not a classifier: never part of a supervised championship
     notes=("Zero-shot matrix completion (TabImpute authors, 2026). Up to 2,000 rows by 1,000 columns per window; "
            "larger tables are filled in overlapping windows."),
     tasks=("imputation",),
     fit_fn=None,  # type: ignore[arg-type]
     impute_fn=_matrixformer_impute,
-    check_fn=missing("matrixformer"),
+    check_fn=missing("torch", "huggingface_hub"),
 ))

@@ -89,15 +89,17 @@ Open source under Apache 2.0. Try it without installing anything, in Colab:
 ## Install
 
 ```bash
-pip install zerograd                  # local engine with TabPFN v2 and TabICLv2
-pip install "zerograd[all]"           # adds Mitra-v2, TabDPT and Kumo-Tabular
+pip install zerograd                  # the local engine and every commercial-use model
+pip install "zerograd[mcp]"           # adds the MCP server for agents
 ```
 
-Or install one model's own package from Python, from a fixed recipe, into the Python you're running (a notebook
-kernel or Colab included):
+That one install brings TabPFN v2, TabICLv2, Mitra-v2, TabDPT, Kumo-Tabular (Python 3.11+) and Inpriora, and all of
+them compete by default. If one can't run, the first `ZeroGrad()` says which and how to fix it.
+
+Non-commercial models install their own package from Python, from a fixed recipe, into the Python you're running
+(a notebook kernel or Colab included):
 
 ```python
-zerograd.install_model("tabdpt")                          # commercial, optional
 zerograd.install_model("limix-2", accept_license=True)    # non-commercial: read its license first (Python 3.12+)
 zerograd.install_model("exaone-tabular", dry_run=True)    # only print the commands
 ```
@@ -136,15 +138,15 @@ In a notebook these render as tables with a badge for commercial and non-commerc
 |---|---|---|---|---|
 | TabPFN v2 | `tabpfn-v2` | Prior Labs License (Apache 2.0 + attribution) | yes | yes |
 | TabICLv2 | `tabicl-v2` | BSD-3-Clause | yes | yes |
-| Mitra-v2 | `mitra-v2` | Apache 2.0 | yes | yes, with `pip install "zerograd[mitra]"` |
-| TabDPT | `tabdpt` | Apache 2.0 | yes | yes, with `pip install "zerograd[tabdpt]"` |
-| Kumo-Tabular (NVIDIA) | `kumo-tabular` | OpenMDW-1.1 (code Apache 2.0) | yes | yes, with `pip install "zerograd[kumo]"` (Python 3.11+) |
+| Mitra-v2 | `mitra-v2` | Apache 2.0 | yes | yes |
+| TabDPT | `tabdpt` | Apache 2.0 | yes | yes |
+| Kumo-Tabular (NVIDIA) | `kumo-tabular` | OpenMDW-1.1 (code Apache 2.0) | yes | yes (Python 3.11+) |
 | Kumo-Tabular Medium, Small | `kumo-tabular-medium`, `kumo-tabular-small` | OpenMDW-1.1 (code Apache 2.0) | yes | by name |
-| Inpriora (Ant Group) | `inpriora` | Apache 2.0 | yes | yes, with `zerograd.install_model("inpriora")` |
+| Inpriora (Ant Group) | `inpriora` | Apache 2.0 | yes | yes |
 | Mitra | `mitra` | Apache 2.0 | yes | by name |
 | FoMo-0D | `fomo-0d` | MIT | yes | anomaly detection |
 | ZEUS | `zeus` | Apache 2.0 | yes | clustering |
-| MatrixFormer | `matrixformer` | Apache 2.0 | yes | imputation, with `zerograd.install_model("matrixformer")` |
+| MatrixFormer | `matrixformer` | Apache 2.0 | yes | imputation |
 
 The full list, with sources and the models that are off by default, is in [MODELS.md](MODELS.md).
 This version runs **classification** (binary and multiclass, up to 10 classes) and **regression** (locally, with

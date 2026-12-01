@@ -18,6 +18,9 @@ Other models (code and weights are theirs, not part of this package):
   TabICL / TabICLv2   BSD-3-Clause, Inria (soda-inria/tabicl)
   Mitra, Mitra-v2     Apache 2.0, Amazon (autogluon)
   TabDPT              Apache 2.0, Layer 6
+  Kumo-Tabular        OpenMDW-1.1 weights, Apache 2.0 code, NVIDIA (structured-data-models)
+  Inpriora            Apache 2.0, Ant Group (ai-for-data/inpriora)
+  MatrixFormer        Apache 2.0, TabImpute authors (jacobf18/MatrixFormer); imputation
   FoMo-0D             MIT, Yuchen Shen (A-Chicharito-S/FoMo-0D); anomaly detection
   ZEUS                Apache 2.0, Jagiellonian University (gmum/zeus); clustering
 
@@ -27,3 +30,8 @@ Third-party code included in this package (inference only, under zerograd/models
   zeus/     from ZEUS, Apache License 2.0, based on TabPFN v1, Copyright 2022 The University of
             Freiburg (Noah Hollmann, Samuel Müller, Katharina Eggensperger, Frank Hutter).
             License and NOTICE in zerograd/models/_vendor/zeus/.
+  inpriora/ from Inpriora (ai-for-data/inpriora@4b0d403), Apache License 2.0, Copyright 2026 Ant Group.
+            Includes code from TabICL (BSD-3-Clause, Inria) and TabPFN (Apache 2.0, Prior Labs).
+            License, NOTICE and THIRD_PARTY_NOTICES.md in zerograd/models/_vendor/inpriora/.
+  matrixformer/ from MatrixFormer (jacobf18/MatrixFormer@a8410b2), Apache License 2.0, inference only
+            (the training code is left out). License in zerograd/models/_vendor/matrixformer/LICENSE.

@@ -223,6 +223,12 @@ def resolve_models(models: list[str] | None, noncommercial: list[str] | tuple[st
     return chosen
 
 
+def missing_defaults() -> list[ModelSpec]:
+    """Default commercial models that should compete but can't run here (a package failed to install, or Kumo on
+    Python 3.10). `pip install zerograd` brings all of them, so this is usually empty."""
+    return [m for m in _REGISTRY.values() if m.commercial and m.default and not m.available]
+
+
 def warn_noncommercial(spec: ModelSpec) -> None:
     warnings.warn(
         NONCOMMERCIAL_NOTICE.format(display=spec.display, license_url=spec.license_url, source=spec.source),

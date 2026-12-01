@@ -1,7 +1,16 @@
 # Changelog
 
-## 0.3.0 (2026-11-27)
+## 0.3.0 (2026-12-01)
 
+* **Every commercial model in the base install.** `pip install zerograd` now brings Mitra-v2, TabDPT, Kumo-Tabular
+  (Python 3.11+) and Inpriora next to TabPFN v2 and TabICLv2, and all six compete by default. Before, the extra
+  models needed `zerograd[all]` or `install_model`, and a championship without them skipped them in silence. The
+  `mitra`, `tabdpt` and `kumo` extras stay, empty, so old install commands still work.
+* **Inpriora and MatrixFormer vendored.** Their packages aren't on PyPI, so their inference code now ships in
+  `zerograd/models/_vendor` with each license and NOTICE (both Apache 2.0). Weights still download from the authors'
+  Hugging Face repositories on first use.
+* **A missing default model says so.** If a default model can't run (a package failed to install, or Kumo-Tabular
+  on Python 3.10), the first `ZeroGrad()` prints which one, why, and how to fix it.
 * **Ensemble in the championship.** When two or more models finish, their equal-weight average competes as one more
   candidate, `Ensemble (TabPFN v2 + TabICLv2 + ...)`, on the same holdout. Nothing is tuned on the holdout, so its
   score is as honest as each member's. It has to beat the best single model to be champion (a tie goes to the single
