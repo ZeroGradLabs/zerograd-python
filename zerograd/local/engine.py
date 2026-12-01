@@ -53,6 +53,8 @@ class LocalZeroGrad:
         self.progress = progress
         self.ui = Console(progress)
         self.ui.greet("local", _models_line(self.specs))
+        if self._models is None:
+            _say_missing_defaults(self.ui)
         self.limits = dict(max_context_rows=max_context_rows, max_holdout_rows=max_holdout_rows,
                            holdout_fraction=holdout_fraction, max_columns=max_columns, max_classes=max_classes,
                            min_rows=min_rows, predict_chunk_rows=predict_chunk_rows)
@@ -791,6 +793,33 @@ class _Live:
 
     def close(self) -> None:
         self._finish()
+
+
+_missing_said = False
+
+
+def _say_missing_defaults(ui: Console) -> None:
+    """Once per process: the default models that won't compete because they can't run here, and how to fix it."""
+    global _missing_said
+    from ..models.registry import missing_defaults
+
+    gone = missing_defaults()
+    if _missing_said or not gone:
+        return
+    _missing_said = True
+    for spec in gone:
+        reason = spec.unavailable_reason()
+        if "Python" in reason:  # nothing to install: the model needs a newer Python
+            ui.say(f"  {ui.warn('!')} {spec.display} won't compete: {reason}.")
+            continue
+        fix = f"zerograd.install_model({spec.name!r})" if spec.name in _recipes() else f"reinstall with {spec.install}"
+        ui.say(f"  {ui.warn('!')} {spec.display} won't compete: {reason}. Fix: {fix}")
+
+
+def _recipes() -> dict:
+    from ..install import RECIPES
+
+    return RECIPES
 
 
 def _models_line(specs: list[ModelSpec]) -> str:

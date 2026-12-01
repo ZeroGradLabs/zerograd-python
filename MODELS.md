@@ -3,21 +3,21 @@
 Generated from the registry (`zerograd.list_models()`), which is also what the license guards enforce.
 ZeroGrad hosts no weights: each model downloads them from its author's repository the first time you use it.
 
-## Commercial use (on by default when installed)
+## Commercial use (all come with `pip install zerograd`, on by default)
 
 | Model | Name | Tasks | License | Weights | Install | Also with `remote=True` |
 |---|---|---|---|---|---|---|
 | TabICLv2 | `tabicl-v2` | classification, regression, anomaly detection, imputation, synthetic data | [BSD-3-Clause](https://github.com/soda-inria/tabicl/blob/main/LICENSE) | huggingface.co/jingang/TabICL | `pip install zerograd` | yes |
 | TabPFN v2 | `tabpfn-v2` | classification, regression, anomaly detection, imputation, synthetic data | [Prior Labs License v1.0 (Apache 2.0 with attribution)](https://huggingface.co/Prior-Labs/TabPFN-v2-clf/blob/main/LICENSE.txt) | huggingface.co/Prior-Labs/TabPFN-v2-clf, huggingface.co/Prior-Labs/TabPFN-v2-reg | `pip install zerograd` | yes |
-| Mitra-v2 | `mitra-v2` | classification, (regression) | [Apache 2.0](https://huggingface.co/autogluon/mitra-classifier-2) | huggingface.co/autogluon/mitra-classifier-2 | `pip install "zerograd[mitra]"` | no |
-| TabDPT | `tabdpt` | classification, regression | [Apache 2.0](https://huggingface.co/Layer6/TabDPT) | huggingface.co/Layer6/TabDPT | `pip install "zerograd[tabdpt]"` | no |
-| Kumo-Tabular | `kumo-tabular` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install "zerograd[kumo]"` | no |
-| Kumo-Tabular Medium | `kumo-tabular-medium` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install "zerograd[kumo]"` | no |
-| Kumo-Tabular Small | `kumo-tabular-small` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install "zerograd[kumo]"` | no |
-| Inpriora | `inpriora` | classification, regression | [Apache 2.0](https://huggingface.co/ai-for-data/inpriora/blob/main/LICENSE) | huggingface.co/ai-for-data/inpriora | `pip install "inpriora @ git+https://github.com/ai-for-data/inpriora.git"` or `zerograd.install_model("inpriora")` | no |
-| Mitra | `mitra` | classification, (regression) | [Apache 2.0](https://huggingface.co/autogluon/mitra-classifier) | huggingface.co/autogluon/mitra-classifier | `pip install "zerograd[mitra]"` | no |
+| Mitra-v2 | `mitra-v2` | classification, (regression) | [Apache 2.0](https://huggingface.co/autogluon/mitra-classifier-2) | huggingface.co/autogluon/mitra-classifier-2 | `pip install zerograd` | no |
+| TabDPT | `tabdpt` | classification, regression | [Apache 2.0](https://huggingface.co/Layer6/TabDPT) | huggingface.co/Layer6/TabDPT | `pip install zerograd` | no |
+| Kumo-Tabular | `kumo-tabular` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install zerograd` (Python 3.11+) | no |
+| Kumo-Tabular Medium | `kumo-tabular-medium` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install zerograd` (Python 3.11+) | no |
+| Kumo-Tabular Small | `kumo-tabular-small` | classification, regression | [OpenMDW-1.1 (code Apache 2.0)](https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE) | huggingface.co/nvidia/Kumo-Tabular | `pip install zerograd` (Python 3.11+) | no |
+| Inpriora | `inpriora` | classification, regression | [Apache 2.0](https://huggingface.co/ai-for-data/inpriora/blob/main/LICENSE) | huggingface.co/ai-for-data/inpriora | `pip install zerograd` | no |
+| Mitra | `mitra` | classification, (regression) | [Apache 2.0](https://huggingface.co/autogluon/mitra-classifier) | huggingface.co/autogluon/mitra-classifier | `pip install zerograd` | no |
 | FoMo-0D | `fomo-0d` | anomaly detection | [MIT](https://github.com/A-Chicharito-S/FoMo-0D/blob/main/LICENSE) | huggingface.co/YuchenShen/FoMo-0D | `pip install zerograd` | no |
-| MatrixFormer | `matrixformer` | imputation | [Apache 2.0](https://huggingface.co/Tabimpute/MatrixFormer) | huggingface.co/Tabimpute/MatrixFormer | `pip install "matrixformer @ git+https://github.com/jacobf18/MatrixFormer.git"` or `zerograd.install_model("matrixformer")` | no |
+| MatrixFormer | `matrixformer` | imputation | [Apache 2.0](https://huggingface.co/Tabimpute/MatrixFormer) | huggingface.co/Tabimpute/MatrixFormer | `pip install zerograd` | no |
 | ZEUS | `zeus` | clustering | [Apache 2.0](https://github.com/gmum/zeus/blob/main/legal/LICENSE.txt) | the authors' checkpoint, linked from github.com/gmum/zeus | `pip install zerograd` | no |
 
 `mitra` (v1) runs only when named; Mitra-v2 replaces it in the default championship.

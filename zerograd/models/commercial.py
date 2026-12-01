@@ -1,4 +1,4 @@
-"""Models whose weights allow commercial use. On by default when their package is installed.
+"""Models whose weights allow commercial use. All of them come with `pip install zerograd` and are on by default.
 
 | model      | license                                   | weights (official repository)        |
 |------------|-------------------------------------------|--------------------------------------|
@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import os
+import sys
 
 import numpy as np
 
@@ -260,10 +261,10 @@ def _kumo_regress(size: str):
 def _kumo_weights(size: str, task: str):
     return lambda: [(KUMO_REPO, _kumo_file(size, task)), (KUMO_REPO, "LICENSE")]
 # ---------------------------------------------------------------- Inpriora (Ant Group)
-# Code and weights Apache 2.0. The package installs from the authors' GitHub. One checkpoint per task, each a folder
+# Code and weights Apache 2.0. The authors' package is not on PyPI, so its inference code is vendored in
+# `zerograd/models/_vendor/inpriora` (upstream ai-for-data/inpriora@4b0d403, with its LICENSE and NOTICE). One checkpoint per task, each a folder
 # with config.json and model.safetensors; we download them through zerograd.weights and pass the folder.
 INPRIORA_REPO = "ai-for-data/inpriora"
-INPRIORA_GIT = "git+https://github.com/ai-for-data/inpriora.git"
 
 
 def _inpriora_files(kind: str) -> list[tuple[str, str]]:
@@ -278,7 +279,7 @@ def _inpriora_dir(kind: str) -> str:
 
 
 def _inpriora_fit(X: np.ndarray, y: np.ndarray, n_classes: int, serving: bool) -> FittedModel:
-    from inpriora import InprioraClassifier
+    from ._vendor.inpriora import InprioraClassifier
 
     model = InprioraClassifier(model_path=_inpriora_dir("classifier"), device=device(), random_seed=0)
     model.fit(X, y)
@@ -286,7 +287,7 @@ def _inpriora_fit(X: np.ndarray, y: np.ndarray, n_classes: int, serving: bool) -
 
 
 def _inpriora_regress(X: np.ndarray, y: np.ndarray, serving: bool) -> FittedRegressor:
-    from inpriora import InprioraRegressor
+    from ._vendor.inpriora import InprioraRegressor
 
     model = InprioraRegressor(model_path=_inpriora_dir("regressor"), device=device(), random_seed=0)
     model.fit(X, y)
@@ -339,7 +340,7 @@ MITRA_V2 = register_model(ModelSpec(
     license_url="https://huggingface.co/autogluon/mitra-classifier-2",
     source="huggingface.co/autogluon/mitra-classifier-2",
     commercial=True,
-    install='pip install "zerograd[mitra]"',
+    install="pip install zerograd",
     max_classes=10,
     notes="Zero-shot (no fine-tuning). The published benchmark numbers use fine-tuning with bagging on a GPU.",
     tasks=("classification", "regression"),
@@ -356,7 +357,7 @@ MITRA_V1 = register_model(ModelSpec(
     license_url="https://huggingface.co/autogluon/mitra-classifier",
     source="huggingface.co/autogluon/mitra-classifier",
     commercial=True,
-    install='pip install "zerograd[mitra]"',
+    install="pip install zerograd",
     max_classes=10,
     default=False,  # superseded by Mitra-v2; run it by name
     tasks=("classification", "regression"),
@@ -373,7 +374,7 @@ TABDPT = register_model(ModelSpec(
     license_url="https://huggingface.co/Layer6/TabDPT",
     source="huggingface.co/Layer6/TabDPT",
     commercial=True,
-    install='pip install "zerograd[tabdpt]"',
+    install="pip install zerograd",
     tasks=("classification", "regression"),
     fit_fn=_tabdpt_fit,
     weights_fn=_tabdpt_weights,
@@ -381,6 +382,12 @@ TABDPT = register_model(ModelSpec(
     regression_weights_fn=_tabdpt_weights,  # one checkpoint for both tasks
     check_fn=missing("tabdpt"),
 ))
+
+
+def _kumo_check() -> str | None:
+    if sys.version_info < (3, 11):
+        return "it needs Python 3.11 or newer"
+    return missing("sdm")()
 
 
 KUMO_NOTES = ("NVIDIA Kumo-Tabular, zero-shot. Needs Python 3.11+. Pretrained on tables up to 60,000 rows and "
@@ -394,7 +401,7 @@ for _size, _default in (("large", True), ("medium", False), ("small", False)):
         license_url="https://huggingface.co/nvidia/Kumo-Tabular/blob/main/LICENSE",
         source=f"huggingface.co/{KUMO_REPO}",
         commercial=True,
-        install='pip install "zerograd[kumo]"',
+        install="pip install zerograd (on Python 3.11 or newer)",
         default=_default,  # the large model joins the default championship; medium and small run by name
         notes=KUMO_NOTES + ("" if _default else " A smaller checkpoint, lighter on CPU; run it by name."),
         tasks=("classification", "regression"),
@@ -402,7 +409,7 @@ for _size, _default in (("large", True), ("medium", False), ("small", False)):
         weights_fn=_kumo_weights(_size, "classification"),
         regress_fn=_kumo_regress(_size),
         regression_weights_fn=_kumo_weights(_size, "regression"),
-        check_fn=missing("sdm"),
+        check_fn=_kumo_check,
     ))
 INPRIORA = register_model(ModelSpec(
     name="inpriora",
@@ -412,13 +419,13 @@ INPRIORA = register_model(ModelSpec(
     license_url="https://huggingface.co/ai-for-data/inpriora/blob/main/LICENSE",
     source=f"huggingface.co/{INPRIORA_REPO}",
     commercial=True,
-    install=f'pip install "inpriora @ {INPRIORA_GIT}"',
+    install="pip install zerograd",
     max_classes=10,
-    notes="Ant Group's Inpriora, zero-shot. Its package installs from the authors' GitHub.",
+    notes="Ant Group's Inpriora, zero-shot.",
     tasks=("classification", "regression"),
     fit_fn=_inpriora_fit,
     weights_fn=lambda: _inpriora_files("classifier"),
     regress_fn=_inpriora_regress,
     regression_weights_fn=lambda: _inpriora_files("regressor"),
-    check_fn=missing("inpriora"),
+    check_fn=missing("torch", "huggingface_hub", "safetensors"),
 ))

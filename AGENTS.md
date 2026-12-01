@@ -11,8 +11,8 @@ Nothing gets trained: your labeled rows are the model's context, every installed
 holdout, and the best one (the champion) answers. It runs on the user's machine with no account and no API key.
 
 ```bash
-pip install zerograd              # TabPFN v2 and TabICLv2, Python 3.10+
-pip install "zerograd[all]"       # adds Mitra-v2, TabDPT and the MCP server
+pip install zerograd              # every commercial-use model, Python 3.10+ (Kumo-Tabular needs 3.11+)
+pip install "zerograd[mcp]"       # adds the MCP server
 ```
 
 ```python

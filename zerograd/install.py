@@ -1,6 +1,6 @@
 """Install a model's own package from a fixed recipe, so you don't have to pip install or git clone it by hand.
 
-    zerograd.install_model("tabdpt")                               # commercial, optional
+    zerograd.install_model("tabdpt")                               # commercial: already in the base install
     zerograd.install_model("limix-2", accept_license=True)         # non-commercial: you accept its license first
     zerograd.install_model("exaone-tabular", dry_run=True)         # only show the commands
 
@@ -31,15 +31,14 @@ class Recipe:
     note: str = ""                   # shown after installing
 
 
-# The same requirements as the extras in pyproject.toml (tests/test_install.py checks they agree).
+# Commercial models come with `pip install zerograd`. Their recipes repair an install where a package went missing,
+# with the same requirements as pyproject.toml (tests/test_install.py checks they agree).
 RECIPES: dict[str, Recipe] = {
     "mitra-v2": Recipe(pip=("autogluon.tabular[mitra]>=1.6",)),
     "mitra": Recipe(pip=("autogluon.tabular[mitra]>=1.6",)),
     "tabdpt": Recipe(pip=("tabdpt>=1.3",)),
     **{name: Recipe(pip=("structured-data-models>=0.3",), python=(3, 11))
        for name in ("kumo-tabular", "kumo-tabular-medium", "kumo-tabular-small")},
-    "matrixformer": Recipe(pip=("matrixformer @ git+https://github.com/jacobf18/MatrixFormer.git",)),
-    "inpriora": Recipe(pip=("inpriora @ git+https://github.com/ai-for-data/inpriora.git",)),
     "tabfm": Recipe(pip=("tabfm[pytorch]",)),
     "exaone-tabular": Recipe(pip=("exaonetabular @ git+https://github.com/LGAI-Research/EXAONE-Tabular.git",)),
     "limix-2": Recipe(git="https://github.com/limix-ldm-ai/LimiX", python=(3, 12)),

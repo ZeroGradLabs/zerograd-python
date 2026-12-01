@@ -17,15 +17,14 @@ def test_every_recipe_names_a_model_and_matches_the_extras():
         get_model(name)  # raises for an unknown name
     toml = Path(__file__).parent.parent.joinpath("pyproject.toml").read_text()  # no tomllib on Python 3.10
 
-    def extra(name):
-        return re.findall(r'"([^"]+)"', re.search(rf"^{name} = \[(.*)\]$", toml, re.M).group(1))
+    base = re.findall(r'^    "([^"]+)",', re.search(r"^dependencies = \[(.*?)^\]", toml, re.M | re.S).group(1), re.M)
+    base = [r.split(";")[0].strip() for r in base]  # Kumo's line carries a Python marker
 
-    assert list(inst.RECIPES["mitra-v2"].pip) == extra("mitra")
-    assert list(inst.RECIPES["mitra"].pip) == extra("mitra")
-    assert list(inst.RECIPES["tabdpt"].pip) == extra("tabdpt")
-    for name in ("kumo-tabular", "kumo-tabular-medium", "kumo-tabular-small"):  # the extra adds a Python marker
-        assert list(inst.RECIPES[name].pip) == [r.split(";")[0].strip() for r in extra("kumo")]
+    for name in ("mitra-v2", "mitra", "tabdpt", "kumo-tabular", "kumo-tabular-medium", "kumo-tabular-small"):
+        assert set(inst.RECIPES[name].pip) <= set(base), name
+    for name in ("kumo-tabular", "kumo-tabular-medium", "kumo-tabular-small"):
         assert inst.RECIPES[name].python == (3, 11)
+    assert "inpriora" not in inst.RECIPES and "matrixformer" not in inst.RECIPES  # vendored, nothing to install
 
 
 def test_noncommercial_needs_the_license_accepted():
