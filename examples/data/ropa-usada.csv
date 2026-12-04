@@ -1,0 +1,1464 @@
+fecha,categoria,tipo,marca,talle,color,estado,bolitas,manchas,agujeros,olor,temporada,estampado,material,precio_sek,destino
+2022-09-01,mujer,blusa,Isolde,L,violeta,4,5,no,no,no,sin dato,encaje,poliéster,50 a 100,reventa
+2022-09-02,mujer,vestido,otra o sin dato,42,multicolor,4,5,sí,no,no,todo el año,floreado,poliéster,100 o más,reventa
+2022-09-05,mujer,camisa,Isolde,XL,rosa,4,4,no,no,no,sin dato,floreado,algodón,menos de 50,reventa
+2022-09-05,mujer,suéter,otra o sin dato,XL,azul,2,3,sí,no,no,sin dato,geométrico,algodón,menos de 50,exportación
+2022-09-05,mujer,remera,otra o sin dato,,rosa,4,4,no,no,no,sin dato,encaje,algodón,menos de 50,reventa
+2022-09-05,mujer,cárdigan,otra o sin dato,L,marrón,2,3,sí,no,no,sin dato,sin dato,viscosa,menos de 50,exportación
+2022-09-05,mujer,top,H&M,40,negro,4,4,no,no,no,sin dato,brillos,poliéster,menos de 50,reventa
+2022-09-05,mujer,vestido,otra o sin dato,XXL,gris,4,4,no,no,no,sin dato,geométrico,acrílico,50 a 100,reventa
+2022-09-06,mujer,remera,otra o sin dato,46,blanco,1,5,sí,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2022-09-08,mujer,blusa,otra o sin dato,S,turquesa,5,5,no,no,no,verano,sin dato,otro o sin dato,50 a 100,reventa
+2022-09-09,mujer,camisa,otra o sin dato,,multicolor,5,5,no,no,no,sin dato,animal print,poliéster,50 a 100,reventa
+2022-09-09,mujer,remera,otra o sin dato,S,rosa,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2022-09-09,mujer,cárdigan,otra o sin dato,XS,azul,4,4,no,no,no,sin dato,brillos,poliéster,50 a 100,reventa
+2022-09-09,mujer,Jacker,otra o sin dato,36,multicolor,4,4,no,no,no,sin dato,animal print,poliéster,50 a 100,reventa
+2022-09-12,mujer,camisa,otra o sin dato,L,rosa,4,4,no,no,no,sin dato,a cuadros,algodón,50 a 100,reventa
+2022-09-12,mujer,blusa,otra o sin dato,S,negro,2,2,no,no,no,sin dato,lunares,poliéster,menos de 50,exportación
+2022-09-12,mujer,camisa,otra o sin dato,S,marrón,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2022-09-12,mujer,blazer,otra o sin dato,,multicolor,4,4,no,no,no,sin dato,geométrico,lana,100 o más,reventa
+2022-09-12,mujer,top,otra o sin dato,L,gris,2,2,sí,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-12,mujer,cárdigan,otra o sin dato,,negro,5,5,no,no,no,sin dato,sin dato,lana,100 o más,reventa
+2022-09-12,mujer,vestido,Indiska,L,multicolor,3,3,no,no,no,sin dato,floreado,viscosa,menos de 50,exportación
+2022-09-14,mujer,blusa,otra o sin dato,S,multicolor,5,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2022-09-14,mujer,cárdigan,otra o sin dato,40,beige,1,4,sí,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-14,mujer,suéter,otra o sin dato,M,beige,3,5,sí,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-14,mujer,top,otra o sin dato,S,rosa,3,3,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-14,mujer,blusa,otra o sin dato,,negro,4,4,no,no,no,sin dato,brillos,algodón,menos de 50,reventa
+2022-09-15,mujer,camisa,otra o sin dato,S,negro,3,3,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-15,mujer,blusa,Isolde,M,multicolor,3,3,no,no,no,sin dato,floreado,viscosa,menos de 50,exportación
+2022-09-15,mujer,blusa,otra o sin dato,,negro,3,5,no,no,no,sin dato,sin dato,viscosa,menos de 50,exportación
+2022-09-15,mujer,blusa,otra o sin dato,,multicolor,5,5,no,no,no,sin dato,floreado,poliéster,menos de 50,reventa
+2022-09-15,mujer,musculosa,otra o sin dato,,multicolor,3,3,sí,no,no,sin dato,floreado,viscosa,menos de 50,exportación
+2022-09-15,mujer,musculosa,Gina Tricot,M,negro,3,3,no,no,no,sin dato,encaje,viscosa,menos de 50,exportación
+2022-09-19,mujer,cárdigan,otra o sin dato,,negro,3,5,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-19,mujer,top,Gina Tricot,XS,marrón,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2022-09-19,mujer,remera,otra o sin dato,L,gris,3,3,no,no,no,sin dato,con logo,algodón,menos de 50,exportación
+2022-09-19,mujer,camisa,otra o sin dato,,azul,3,5,sí,no,no,sin dato,floreado,poliéster,menos de 50,exportación
+2022-09-19,mujer,remera,otra o sin dato,L,multicolor,3,5,no,no,no,sin dato,floreado,poliéster,menos de 50,exportación
+2022-09-20,mujer,top,otra o sin dato,40,azul,5,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2022-09-20,mujer,remera,otra o sin dato,M,amarillo,5,5,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2022-09-21,mujer,remera,otra o sin dato,42,azul,3,5,no,no,no,sin dato,sin dato,poliéster,menos de 50,exportación
+2022-09-21,mujer,musculosa,H&M,L,negro,3,5,sí,no,no,verano,liso,viscosa,menos de 50,exportación
+2022-09-21,mujer,camisa,otra o sin dato,38,azul,3,4,sí,no,no,sin dato,rayado,algodón,menos de 50,exportación
+2022-09-21,mujer,top,Hamton Republic (Kappahl),L,multicolor,3,4,no,no,no,sin dato,floreado,viscosa,menos de 50,exportación
+2022-09-21,mujer,blusa,otra o sin dato,38,verde,3,5,sí,no,no,sin dato,encaje,algodón,menos de 50,exportación
+2022-09-21,mujer,musculosa,otra o sin dato,XL,blanco,2,5,sí,no,no,verano,brillos,algodón,menos de 50,exportación
+2022-09-21,mujer,remera,otra o sin dato,S,blanco,3,4,sí,no,no,sin dato,rayado,algodón,menos de 50,exportación
+2022-09-21,mujer,suéter,otra o sin dato,,multicolor,3,4,no,no,no,sin dato,floreado,algodón,menos de 50,exportación
+2022-09-22,mujer,top,otra o sin dato,,rosa,3,3,no,no,no,sin dato,floreado,algodón,menos de 50,exportación
+2022-09-23,mujer,musculosa,otra o sin dato,S,violeta,5,5,no,no,no,sin dato,encaje,viscosa,menos de 50,reventa
+2022-09-23,mujer,top,H&M,M,gris,5,5,no,no,no,sin dato,liso,otro o sin dato,50 a 100,reventa
+2022-09-23,mujer,blusa,otra o sin dato,,multicolor,4,5,sí,no,no,sin dato,floreado,poliéster,menos de 50,exportación
+2022-09-23,mujer,remera,otra o sin dato,S,multicolor,5,5,no,no,no,sin dato,floreado,viscosa,50 a 100,reventa
+2022-09-23,mujer,remera,otra o sin dato,L,multicolor,4,4,no,no,no,sin dato,floreado,algodón,menos de 50,exportación
+2022-09-23,mujer,vestido,otra o sin dato,,negro,5,5,no,no,no,sin dato,liso,poliéster,menos de 50,reventa
+2022-09-23,mujer,top,otra o sin dato,,blanco,2,5,sí,no,no,sin dato,rayado,algodón,menos de 50,exportación
+2022-09-23,mujer,blusa,Isolde,XL,multicolor,4,4,no,no,no,sin dato,floreado,algodón,menos de 50,exportación
+2022-09-23,mujer,Tunic,otra o sin dato,40,multicolor,4,5,no,no,no,sin dato,geométrico,viscosa,50 a 100,reventa
+2022-09-23,mujer,top,otra o sin dato,M,blanco,4,4,no,no,no,sin dato,rayado,algodón,menos de 50,exportación
+2022-09-23,mujer,blusa,otra o sin dato,L,multicolor,5,5,no,no,no,sin dato,floreado,poliéster,100 o más,reventa
+2022-09-23,mujer,musculosa,otra o sin dato,M,gris,3,5,sí,no,no,sin dato,liso,algodón,menos de 50,exportación
+2022-09-23,mujer,vestido,otra o sin dato,,azul,3,4,sí,no,no,sin dato,liso,algodón,menos de 50,exportación
+2022-09-26,mujer,blusa,otra o sin dato,,multicolor,3,3,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-26,mujer,Jacker,otra o sin dato,36,azul,2,4,sí,no,no,sin dato,liso,poliéster,menos de 50,exportación
+2022-09-26,mujer,top,otra o sin dato,S,multicolor,5,5,no,no,no,sin dato,Metallic,otro o sin dato,100 o más,reventa
+2022-09-26,mujer,vestido,otra o sin dato,S,multicolor,5,5,no,no,no,sin dato,floreado,viscosa,50 a 100,reventa
+2022-09-26,mujer,vestido,otra o sin dato,,multicolor,5,5,no,no,no,sin dato,rayado,poliéster,menos de 50,reventa
+2022-09-26,mujer,suéter,H&M,M,multicolor,3,4,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-27,mujer,remera,otra o sin dato,,verde,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2022-09-27,mujer,suéter,otra o sin dato,,violeta,3,5,sí,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2022-09-28,mujer,suéter,otra o sin dato,,azul,3,3,sí,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-09-28,mujer,blazer,otra o sin dato,XL,rojo,2,1,no,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-09-28,mujer,musculosa,otra o sin dato,L,multicolor,5,5,no,no,no,todo el año,geométrico,poliéster,50 a 100,reventa
+2022-09-28,mujer,Jacker,otra o sin dato,S,multicolor,3,5,sí,no,no,todo el año,geométrico,poliéster,menos de 50,exportación
+2022-09-28,mujer,remera,otra o sin dato,M,naranja,5,5,no,no,no,todo el año,liso,viscosa,50 a 100,reventa
+2022-09-28,mujer,musculosa,otra o sin dato,XS,multicolor,5,5,no,no,no,todo el año,encaje,viscosa,menos de 50,reventa
+2022-09-28,mujer,remera,otra o sin dato,,multicolor,3,5,no,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2022-09-29,mujer,cárdigan,otra o sin dato,L,rosa,1,2,sí,no,no,todo el año,liso,viscosa,50 a 100,exportación
+2022-09-29,mujer,remera,otra o sin dato,S,blanco,1,5,sí,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2022-09-29,mujer,blusa,otra o sin dato,S,multicolor,5,5,no,no,no,primavera,floreado,viscosa,50 a 100,reventa
+2022-09-29,mujer,Robe,otra o sin dato,,multicolor,1,5,sí,no,no,todo el año,floreado,lana,menos de 50,exportación
+2022-09-29,mujer,suéter,otra o sin dato,S,blanco,5,5,no,no,no,todo el año,liso,viscosa,100 o más,reventa
+2022-09-29,mujer,blusa,Gina Tricot,XS,negro,5,5,no,no,no,todo el año,liso,poliéster,50 a 100,reventa
+2022-09-29,mujer,blusa,otra o sin dato,,multicolor,2,5,no,no,no,todo el año,floreado,viscosa,50 a 100,exportación
+2022-09-30,mujer,top,otra o sin dato,XS,blanco,4,5,sí,no,no,verano,liso,poliéster,menos de 50,reciclaje
+2022-09-30,mujer,suéter,H&M,M,amarillo,5,5,no,no,no,todo el año,liso,algodón,50 a 100,reventa
+2022-10-03,mujer,blusa,Lindex,XL,violeta,4,5,no,no,no,todo el año,liso,viscosa,menos de 50,reventa
+2022-10-03,mujer,camisa,otra o sin dato,,multicolor,3,5,sí,no,no,todo el año,liso,poliéster,menos de 50,exportación
+2022-10-03,mujer,suéter,otra o sin dato,S,negro,3,3,no,no,no,todo el año,liso,acrílico,menos de 50,exportación
+2022-10-03,mujer,suéter,Isolde,M,azul,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2022-10-03,mujer,suéter,otra o sin dato,M,negro,1,2,no,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-10-05,mujer,top,otra o sin dato,S,blanco,4,5,sí,no,no,todo el año,liso,seda,menos de 50,otro
+2022-10-05,mujer,suéter,otra o sin dato,XL,negro,3,5,sí,no,no,todo el año,con logo,algodón,50 a 100,otro
+2022-10-06,mujer,blusa,otra o sin dato,S,blanco,3,5,sí,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-10-06,mujer,vestido,otra o sin dato,M,azul,5,5,sí,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2022-10-06,mujer,top,otra o sin dato,M,blanco,1,5,sí,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2022-10-06,mujer,top,otra o sin dato,,multicolor,3,5,no,no,no,todo el año,floreado,algodón,50 a 100,exportación
+2022-10-06,mujer,suéter,otra o sin dato,S,blanco,5,2,no,no,no,todo el año,liso,otro o sin dato,menos de 50,exportación
+2022-10-06,mujer,top,Isolde,,blanco,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2022-10-10,mujer,blusa,Lindex,40,azul,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2022-10-10,mujer,top,otra o sin dato,M,negro,3,5,sí,no,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2022-10-10,mujer,camisa,H&M,38,negro,2,4,no,no,no,todo el año,liso,viscosa,menos de 50,exportación
+2022-10-10,mujer,musculosa,otra o sin dato,L,rojo,4,5,sí,no,no,verano,liso,algodón,menos de 50,exportación
+2022-10-10,mujer,suéter,otra o sin dato,M,rojo,3,4,sí,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2022-10-10,mujer,remera,otra o sin dato,L,negro,5,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2022-10-11,mujer,blusa,H&M,34,negro,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2022-10-11,mujer,blusa,otra o sin dato,S,negro,5,5,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2022-10-13,mujer,musculosa,otra o sin dato,M,rosa,4,5,no,no,no,verano,encaje,viscosa,menos de 50,reventa
+2022-10-17,mujer,vestido,otra o sin dato,,multicolor,3,4,no,no,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2022-10-17,mujer,camisa,otra o sin dato,M,blanco,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2022-10-17,mujer,cárdigan,otra o sin dato,38,naranja,3,3,no,no,no,todo el año,liso,lana,menos de 50,exportación
+2022-10-17,mujer,remera,Isolde,L,multicolor,4,4,sí,no,no,todo el año,floreado,viscosa,menos de 50,exportación
+2022-10-18,mujer,suéter,otra o sin dato,M,negro,5,5,no,no,no,todo el año,rayado,lana,100 o más,reventa
+2022-10-21,mujer,vestido,otra o sin dato,40,multicolor,4,5,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2022-10-21,mujer,camisa,otra o sin dato,L,beige,2,3,no,no,no,todo el año,liso,poliéster,menos de 50,exportación
+2022-10-24,mujer,blusa,otra o sin dato,,multicolor,1,4,sí,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2022-10-24,mujer,blusa,Esprit,L,negro,4,4,no,no,no,todo el año,brillos,algodón,menos de 50,exportación
+2022-10-24,mujer,suéter,Lindex,42,negro,3,3,no,no,no,todo el año,liso,algodón,menos de 50,reventa
+2022-10-24,mujer,remera,otra o sin dato,,negro,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2022-10-24,mujer,remera,Lindex,M,negro,4,4,no,no,no,todo el año,liso,viscosa,menos de 50,exportación
+2022-10-25,mujer,remera,otra o sin dato,M,azul,2,4,sí,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-10-25,mujer,musculosa,otra o sin dato,40,rosa,3,3,sí,no,no,verano,encaje,algodón,menos de 50,exportación
+2022-10-25,mujer,cárdigan,otra o sin dato,XS,azul,4,4,no,no,no,todo el año,liso,poliéster,50 a 100,exportación
+2022-10-26,mujer,blusa,otra o sin dato,XS,negro,2,3,no,no,no,todo el año,liso,poliéster,menos de 50,reciclaje
+2022-10-26,mujer,remera,otra o sin dato,XL,beige,3,5,no,no,no,todo el año,animal print,algodón,menos de 50,reventa
+2022-10-26,mujer,remera,otra o sin dato,M,amarillo,4,5,sí,no,no,todo el año,liso,algodón,menos de 50,reventa
+2022-10-27,mujer,Tunic,otra o sin dato,36,multicolor,4,4,sí,no,no,todo el año,floreado,viscosa,50 a 100,exportación
+2022-10-27,mujer,camisa,Hamton Republic (Kappahl),M,azul,3,3,no,no,no,todo el año,floreado,viscosa,menos de 50,exportación
+2022-10-27,mujer,remera,otra o sin dato,,rosa,5,4,no,no,no,todo el año,liso,algodón,50 a 100,reventa
+2022-10-27,mujer,suéter,H&M,S,naranja,3,4,sí,no,no,todo el año,liso,algodón,50 a 100,exportación
+2022-10-31,mujer,camisa,H&M,38,negro,5,5,no,no,no,todo el año,liso,algodón,50 a 100,reventa
+2022-10-31,mujer,top,otra o sin dato,L,azul,2,5,sí,no,no,todo el año,liso,algodón,menos de 50,reciclaje
+2022-10-31,mujer,suéter,otra o sin dato,M,azul,2,2,no,no,no,todo el año,liso,algodón,menos de 50,exportación
+2022-10-31,mujer,remera,otra o sin dato,,azul,2,5,no,no,no,todo el año,liso,poliéster,menos de 50,reventa
+2022-12-02,mujer,pollera,Kappahl,44,azul,3,4,leves,no,no,verano,sin dato,algodón,menos de 50,exportación
+2022-12-02,mujer,suéter,otra o sin dato,L,gris,2,1,fuertes,no,fuertes,invierno,sin dato,acrílico,menos de 50,exportación
+2022-12-08,mujer,Training top,otra o sin dato,44,negro,3,5,no,no,leves,todo el año,con logo,poliéster,menos de 50,exportación
+2022-12-14,mujer,suéter,otra o sin dato,,amarillo,4,4,no,no,fuertes,otoño,sin dato,poliéster,menos de 50,exportación
+2022-12-15,niños,blusa,otra o sin dato,122,multicolor,5,5,no,no,no,primavera,floreado,algodón,50 a 100,reventa
+2022-12-15,mujer,pantalón,otra o sin dato,S,rojo,5,4,no,no,no,primavera,con logo,algodón,50 a 100,reventa
+2023-02-11,hombre,Outerwear,Mywear (Ica),XXL,multicolor,5,5,no,no,leves,otoño,a cuadros,poliéster,100 o más,reventa
+2023-02-15,hombre,suéter,otra o sin dato,L,rojo,3,3,leves,no,no,otoño,con logo,algodón,menos de 50,exportación
+2023-04-04,unisex,Winter trousers,otra o sin dato,50,azul,4,4,leves,no,no,otoño,sin dato,poliéster,50 a 100,reventa
+2023-04-11,mujer,blusa,otra o sin dato,44,rojo,4,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-04-11,mujer,cárdigan,otra o sin dato,,blanco,4,4,no,no,no,todo el año,geométrico,acrílico,100 o más,reventa
+2023-04-11,niños,camisa,otra o sin dato,XL,blanco,2,5,leves,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-04-12,mujer,Tunic,otra o sin dato,onesize,multicolor,3,4,no,leves,no,todo el año,floreado,viscosa,menos de 50,reventa
+2023-04-12,mujer,pantalón,otra o sin dato,,beige,2,3,no,no,leves,todo el año,animal print,poliéster,menos de 50,exportación
+2023-04-12,mujer,top,otra o sin dato,42,blanco,3,4,no,no,leves,verano,rayado,algodón,menos de 50,exportación
+2023-04-14,niños,Pajamas,otra o sin dato,68,blanco,3,4,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-04-14,mujer,calzas,otra o sin dato,S,gris,4,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-04-14,niños,pantalón,Zara,140,marrón,4,5,no,no,no,otoño,sin dato,algodón,50 a 100,reventa
+2023-04-18,mujer,musculosa,otra o sin dato,XL,blanco,3,5,leves,no,no,sin dato,otro,algodón,50 a 100,reciclaje
+2023-04-18,mujer,vestido,otra o sin dato,,rosa,5,5,no,no,no,verano,sin dato,algodón,100 o más,reventa
+2023-04-18,hombre,top,otra o sin dato,M,multicolor,3,4,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-04-18,mujer,top,otra o sin dato,S,negro,3,5,no,no,leves,todo el año,sin dato,poliéster,100 o más,reciclaje
+2023-04-18,mujer,top,otra o sin dato,XXL,azul,3,3,no,no,leves,sin dato,sin dato,algodón,50 a 100,reciclaje
+2023-04-18,unisex,jean,otra o sin dato,,negro,3,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reciclaje
+2023-04-18,mujer,short,otra o sin dato,M,negro,3,5,no,leves,no,verano,sin dato,poliéster,menos de 50,reciclaje
+2023-04-18,mujer,top,otra o sin dato,XS,negro,3,3,no,no,no,sin dato,sin dato,viscosa,menos de 50,reciclaje
+2023-04-19,hombre,chaleco,otra o sin dato,M,marrón,2,2,no,no,no,todo el año,geométrico,algodón,menos de 50,exportación
+2023-04-19,niños,buzo con capucha,Lager 157,110,blanco,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-04-19,mujer,top,otra o sin dato,M,amarillo,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-04-20,mujer,remera,otra o sin dato,S,blanco,3,5,leves,no,leves,sin dato,con logo,algodón,menos de 50,exportación
+2023-04-21,hombre,pantalón,otra o sin dato,,azul,1,4,leves,fuertes,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-04-21,hombre,suéter,otra o sin dato,40,azul,3,3,no,no,no,otoño,geométrico,lana,100 o más,reventa
+2023-04-21,mujer,blusa,otra o sin dato,42,marrón,3,5,no,no,no,todo el año,lunares,poliéster,menos de 50,exportación
+2023-04-21,mujer,top,Kappahl,L,gris,2,4,fuertes,leves,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-04-21,niños,top,Lager 157,,negro,2,4,leves,no,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-04-24,mujer,suéter,otra o sin dato,,gris,3,5,leves,no,no,sin dato,sin dato,viscosa,menos de 50,reciclaje
+2023-04-25,mujer,top,Isolde,L,azul,3,3,no,no,no,sin dato,sin dato,algodón,50 a 100,exportación
+2023-04-25,hombre,camisa,otra o sin dato,XL,rosa,2,5,leves,no,leves,sin dato,sin dato,algodón,menos de 50,reciclaje
+2023-04-25,mujer,remera,otra o sin dato,L,rosa,2,4,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-04-25,niños,remera,H&M,68,gris,2,5,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-04-25,niños,remera,otra o sin dato,,azul,2,3,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-04-25,mujer,calzas,otra o sin dato,L,negro,4,2,no,no,leves,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2023-04-25,mujer,remera,otra o sin dato,XL,negro,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-04-26,mujer,Winter trousers,otra o sin dato,L,beige,3,5,leves,no,no,invierno,bordado,algodón,50 a 100,exportación
+2023-04-26,niños,top,H&M,56,blanco,3,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-04-26,niños,top,Lindex,62,blanco,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-04-26,mujer,blusa,otra o sin dato,,rosa,4,5,no,no,no,verano,bordado,algodón,50 a 100,reventa
+2023-04-26,niños,vestido,otra o sin dato,,naranja,5,5,no,no,no,todo el año,lunares,poliéster,50 a 100,reventa
+2023-04-27,niños,vestido,otra o sin dato,56,rosa,4,5,no,no,no,verano,floreado,algodón,50 a 100,reventa
+2023-04-27,niños,top,Cubus,86,beige,2,3,no,no,no,otoño,rayado,algodón,menos de 50,exportación
+2023-04-27,niños,vestido,otra o sin dato,50,rojo,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-04-28,mujer,suéter,H&M,S,blanco,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-04-28,mujer,short,otra o sin dato,S,azul,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-04-28,hombre,top,H&M,L,gris,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-04-28,mujer,cárdigan,otra o sin dato,,gris,5,2,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-04-28,hombre,pollera,otra o sin dato,M,gris,5,2,no,no,no,todo el año,geométrico,seda,menos de 50,reciclaje
+2023-05-15,mujer,Tunic,otra o sin dato,M,azul,5,5,no,no,no,primavera,floreado,viscosa,50 a 100,reventa
+2023-05-15,mujer,blusa,H&M,36,blanco,2,4,fuertes,no,leves,primavera,lunares,poliéster,menos de 50,exportación
+2023-05-15,mujer,campera,otra o sin dato,38,azul,4,5,no,no,leves,primavera,sin dato,algodón,50 a 100,reventa
+2023-05-19,hombre,remera,otra o sin dato,M,gris,4,4,leves,no,fuertes,verano,con logo,algodón,menos de 50,exportación
+2023-05-19,mujer,pantalón,otra o sin dato,40,azul,3,4,leves,no,leves,otoño,sin dato,algodón,menos de 50,exportación
+2023-05-19,mujer,suéter,otra o sin dato,S,rosa,3,4,no,no,no,primavera,floreado,algodón,menos de 50,exportación
+2023-05-19,mujer,buzo con capucha,otra o sin dato,L,gris,2,4,fuertes,no,fuertes,primavera,con logo,algodón,menos de 50,exportación
+2023-05-19,niños,suéter,otra o sin dato,110,negro,3,4,fuertes,no,leves,otoño,con logo,algodón,menos de 50,exportación
+2023-05-19,mujer,campera,otra o sin dato,M,azul,3,5,fuertes,no,leves,otoño,sin dato,poliéster,menos de 50,exportación
+2023-05-22,mujer,remera,Kappahl,42,rojo,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-05-22,mujer,cárdigan,otra o sin dato,,azul,3,2,no,no,fuertes,otoño,sin dato,lana,menos de 50,exportación
+2023-05-22,hombre,camisa,otra o sin dato,L,azul,5,5,no,no,no,otoño,sin dato,algodón,50 a 100,reventa
+2023-05-22,hombre,suéter,otra o sin dato,L,verde,5,4,no,no,no,otoño,sin dato,poliéster,50 a 100,reventa
+2023-05-26,niños,suéter,otra o sin dato,,rojo,2,2,no,no,no,invierno,con logo,acrílico,menos de 50,exportación
+2023-05-26,mujer,pantalón,otra o sin dato,38,negro,2,4,no,no,no,todo el año,sin dato,algodón,50 a 100,exportación
+2023-05-26,niños,top,H&M,56,blanco,4,4,leves,no,no,todo el año,lunares,algodón,menos de 50,reventa
+2023-05-26,unisex,musculosa,otra o sin dato,S,negro,4,4,leves,no,no,verano,con logo,algodón,50 a 100,reciclaje
+2023-05-26,niños,top,otra o sin dato,,blanco,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-26,mujer,pantalón,otra o sin dato,,gris,2,5,leves,no,no,todo el año,brillos,viscosa,50 a 100,exportación
+2023-05-26,niños,pantalón,H&M,68,rojo,2,1,no,no,leves,invierno,con logo,acrílico,menos de 50,exportación
+2023-05-29,niños,cárdigan,otra o sin dato,,negro,1,4,leves,no,leves,todo el año,con logo,algodón,menos de 50,exportación
+2023-05-29,mujer,chaleco,Kappahl,44,negro,3,4,leves,no,no,todo el año,sin dato,poliéster,menos de 50,otro
+2023-05-29,mujer,cárdigan,otra o sin dato,S,blanco,2,4,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-05-29,mujer,suéter,otra o sin dato,S,blanco,5,5,no,no,no,todo el año,con logo,algodón,50 a 100,reciclaje
+2023-05-29,niños,top,Lindex,122,rosa,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-29,hombre,pantalón,otra o sin dato,XL,beige,3,5,leves,fuertes,no,todo el año,sin dato,algodón,50 a 100,reciclaje
+2023-05-29,mujer,top,otra o sin dato,M,azul,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,exportación
+2023-05-29,hombre,pantalón,otra o sin dato,M,beige,4,4,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-05-29,niños,remera,Lindex,128,negro,2,4,no,no,leves,todo el año,geométrico,poliéster,50 a 100,reciclaje
+2023-05-29,unisex,buzo con capucha,Lager 157,S,rosa,2,2,leves,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-05-29,niños,top,H&M,122,rosa,5,5,leves,leves,no,todo el año,floreado,algodón,50 a 100,otro
+2023-05-29,mujer,campera,otra o sin dato,,marrón,3,3,leves,fuertes,no,otoño,sin dato,algodón,100 o más,exportación
+2023-05-29,niños,top,Lindex,128,rosa,2,2,leves,no,no,todo el año,sin dato,poliéster,50 a 100,reciclaje
+2023-05-30,mujer,blusa,Isolde,,negro,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2023-05-30,mujer,buzo con capucha,otra o sin dato,,beige,2,4,no,no,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2023-05-30,hombre,short,otra o sin dato,M,multicolor,2,4,fuertes,no,no,verano,otro,poliéster,menos de 50,exportación
+2023-05-30,niños,pantalón,Lindex,116,gris,2,5,no,fuertes,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-05-30,niños,pantalón,otra o sin dato,86,violeta,4,4,no,no,no,otoño,sin dato,algodón,menos de 50,reventa
+2023-05-30,niños,remera,otra o sin dato,110,naranja,3,4,fuertes,no,no,verano,otro,algodón,menos de 50,exportación
+2023-05-30,mujer,short,otra o sin dato,38,verde,5,5,no,no,no,verano,con logo,algodón,50 a 100,reventa
+2023-05-30,mujer,musculosa,otra o sin dato,L,azul,4,4,no,no,no,verano,floreado,viscosa,menos de 50,exportación
+2023-05-30,niños,musculosa,otra o sin dato,128,negro,2,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-05-30,mujer,jean,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-30,niños,camisa,Lindex,128,multicolor,4,5,no,no,leves,primavera,a cuadros,algodón,menos de 50,reventa
+2023-05-30,unisex,campera,Isolde,48,beige,1,4,fuertes,no,fuertes,primavera,sin dato,algodón,menos de 50,exportación
+2023-05-30,mujer,short,otra o sin dato,M,beige,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-30,mujer,musculosa,otra o sin dato,M,amarillo,2,4,no,fuertes,leves,verano,otro,poliéster,menos de 50,exportación
+2023-05-30,mujer,short,otra o sin dato,40,blanco,3,4,leves,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-05-30,niños,jean,Kappahl,128,gris,5,5,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-05-30,niños,jean,otra o sin dato,134,beige,3,4,fuertes,no,no,primavera,con logo,algodón,menos de 50,exportación
+2023-05-30,niños,jean,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-30,hombre,remera,otra o sin dato,,negro,2,4,no,no,no,verano,otro,algodón,menos de 50,exportación
+2023-05-30,unisex,remera,H&M,M,negro,4,4,no,no,leves,verano,otro,algodón,menos de 50,exportación
+2023-05-30,niños,pantalón,H&M,122,marrón,2,4,leves,leves,no,otoño,con logo,algodón,menos de 50,exportación
+2023-05-30,niños,calzas,otra o sin dato,,blanco,1,1,fuertes,fuertes,no,todo el año,otro,poliéster,menos de 50,reciclaje
+2023-05-30,niños,suéter,otra o sin dato,122,verde,3,3,leves,no,no,otoño,rayado,algodón,menos de 50,exportación
+2023-05-31,mujer,top,Kappahl,S,blanco,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-05-31,niños,top,Zara,134,negro,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-31,mujer,musculosa,H&M,XS,rosa,4,4,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-05-31,hombre,pantalón,otra o sin dato,,beige,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-31,niños,Winter trousers,otra o sin dato,86,multicolor,4,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-05-31,niños,remera,H&M,,rosa,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-05-31,mujer,suéter,otra o sin dato,,naranja,3,2,no,no,no,otoño,sin dato,algodón,menos de 50,exportación
+2023-05-31,mujer,Tunic,otra o sin dato,S,multicolor,4,4,no,no,no,todo el año,rayado,lana,50 a 100,reventa
+2023-05-31,mujer,vestido,Indiska,M,negro,5,5,no,no,no,verano,floreado,viscosa,50 a 100,reventa
+2023-05-31,niños,pantalón,Zara,164,negro,4,5,leves,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-05-31,unisex,remera,otra o sin dato,L,rojo,2,1,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-05-31,mujer,top,Gina Tricot,S,negro,3,5,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-06-02,mujer,jean,Isolde,46,azul,3,5,leves,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-06-02,mujer,remera,otra o sin dato,48,rosa,1,2,leves,no,no,verano,sin dato,algodón,menos de 50,reciclaje
+2023-06-05,unisex,Winter trousers,otra o sin dato,L,negro,4,5,leves,no,no,invierno,sin dato,poliéster,100 o más,reventa
+2023-06-05,unisex,campera,otra o sin dato,S,azul,1,2,fuertes,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2023-06-08,mujer,remera,otra o sin dato,M,amarillo,3,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-06-09,mujer,cárdigan,otra o sin dato,,rosa,4,4,no,no,leves,primavera,sin dato,algodón,menos de 50,exportación
+2023-06-09,mujer,top,otra o sin dato,M,blanco,1,5,fuertes,no,leves,sin dato,sin dato,algodón,menos de 50,exportación
+2023-06-09,hombre,camisa,otra o sin dato,XXL,azul,5,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-06-09,mujer,top,Isolde,48,blanco,4,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-06-13,mujer,pantalón,otra o sin dato,M,negro,4,5,no,no,no,verano,sin dato,algodón,50 a 100,reciclaje
+2023-06-13,mujer,pantalón,otra o sin dato,M,negro,2,1,no,no,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-13,hombre,suéter,otra o sin dato,M,gris,3,4,fuertes,leves,no,invierno,con logo,algodón,50 a 100,reciclaje
+2023-06-13,mujer,pantalón,otra o sin dato,48,beige,3,3,fuertes,no,no,todo el año,sin dato,algodón,50 a 100,reciclaje
+2023-06-15,niños,top,otra o sin dato,,negro,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-06-16,mujer,cárdigan,otra o sin dato,,blanco,3,4,leves,no,no,todo el año,sin dato,algodón,50 a 100,exportación
+2023-06-16,mujer,cárdigan,H&M,S,gris,3,3,no,no,leves,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-06-19,niños,short,otra o sin dato,92,azul,3,5,no,fuertes,no,verano,sin dato,algodón,menos de 50,reciclaje
+2023-06-19,mujer,chaleco,otra o sin dato,,marrón,4,5,no,no,no,otoño,sin dato,poliéster,menos de 50,reventa
+2023-06-19,mujer,Tunic,otra o sin dato,XL,negro,3,3,leves,no,leves,todo el año,rayado,algodón,menos de 50,exportación
+2023-06-19,mujer,top,otra o sin dato,38,negro,5,5,no,no,no,todo el año,animal print,viscosa,50 a 100,reventa
+2023-06-20,mujer,cárdigan,Lindex,L,rosa,2,5,no,no,leves,sin dato,sin dato,algodón,menos de 50,exportación
+2023-06-20,niños,top,H&M,122,blanco,4,4,no,no,no,todo el año,lunares,algodón,menos de 50,reventa
+2023-06-20,hombre,blazer,otra o sin dato,,negro,4,5,no,no,no,todo el año,otro,otro o sin dato,100 o más,reventa
+2023-06-20,mujer,blusa,Only,36,blanco,4,5,no,no,no,todo el año,lunares,poliéster,50 a 100,reventa
+2023-06-21,mujer,vestido,Kappahl,40,negro,4,4,no,no,fuertes,verano,sin dato,viscosa,menos de 50,reciclaje
+2023-06-21,mujer,pollera,Only,M,negro,4,5,leves,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-06-21,mujer,blusa,Zara,XS,negro,4,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-06-21,hombre,remera,Lager 157,S,azul,3,5,leves,no,leves,todo el año,sin dato,algodón,50 a 100,reciclaje
+2023-06-21,mujer,pollera,otra o sin dato,,negro,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-06-21,mujer,buzo con capucha,otra o sin dato,38,rosa,4,5,leves,no,no,todo el año,bordado,poliéster,menos de 50,reciclaje
+2023-06-22,hombre,remera,otra o sin dato,,blanco,5,1,fuertes,leves,leves,verano,sin dato,algodón,menos de 50,reventa
+2023-06-22,hombre,top,otra o sin dato,L,blanco,2,3,fuertes,no,no,todo el año,bordado,algodón,menos de 50,exportación
+2023-06-22,mujer,cárdigan,otra o sin dato,46,negro,3,5,leves,no,fuertes,verano,sin dato,poliéster,50 a 100,reciclaje
+2023-06-22,mujer,vestido,Zara,S,negro,4,5,no,no,no,todo el año,rayado,viscosa,menos de 50,reventa
+2023-06-22,mujer,campera,otra o sin dato,34,azul,3,3,fuertes,no,no,primavera,sin dato,poliéster,100 o más,reventa
+2023-06-22,hombre,blazer,otra o sin dato,,gris,5,5,no,no,no,todo el año,a cuadros,poliéster,50 a 100,reventa
+2023-06-26,mujer,vestido,otra o sin dato,34,turquesa,3,4,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-06-26,mujer,vestido,Kappahl,36,multicolor,4,4,leves,no,no,verano,floreado,viscosa,50 a 100,reventa
+2023-06-26,mujer,pantalón,H&M,34,azul,4,5,no,no,no,verano,sin dato,otro o sin dato,50 a 100,reventa
+2023-06-26,mujer,campera,otra o sin dato,XXL,negro,4,5,leves,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-06-26,mujer,vestido,H&M,34,negro,2,5,no,leves,leves,todo el año,otro,algodón,menos de 50,reciclaje
+2023-06-26,mujer,top,otra o sin dato,XXXL,gris,4,5,no,no,no,todo el año,brillos,poliéster,50 a 100,reventa
+2023-06-26,mujer,cárdigan,otra o sin dato,L,verde,4,2,no,no,no,otoño,sin dato,lino,100 o más,reventa
+2023-06-26,mujer,suéter,otra o sin dato,XL,rosa,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-06-26,mujer,top,Lindex,L,rosa,4,5,no,no,no,primavera,floreado,algodón,100 o más,reventa
+2023-06-27,hombre,camisa,otra o sin dato,XXL,marrón,4,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,otro
+2023-06-27,hombre,remera,Mywear (Ica),XL,negro,5,5,no,no,fuertes,todo el año,sin dato,algodón,menos de 50,otro
+2023-06-27,mujer,jean,otra o sin dato,40,negro,3,4,no,no,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-27,mujer,blusa,Gina Tricot,S,rosa,5,5,no,no,no,todo el año,encaje,poliéster,50 a 100,reventa
+2023-06-27,mujer,musculosa,otra o sin dato,,rojo,5,5,no,no,no,verano,Transparent,poliéster,menos de 50,reventa
+2023-06-27,mujer,suéter,otra o sin dato,S,amarillo,3,2,no,no,leves,todo el año,sin dato,nylon,menos de 50,exportación
+2023-06-27,niños,jean,Only,140,azul,3,4,no,no,leves,todo el año,sin dato,algodón,menos de 50,reventa
+2023-06-27,niños,Outerwear,Kappahl,86,negro,2,2,no,no,no,todo el año,sin dato,poliéster,menos de 50,otro
+2023-06-28,mujer,remera,otra o sin dato,M,negro,5,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-06-28,mujer,blusa,H&M,,blanco,5,5,no,no,no,todo el año,geométrico,otro o sin dato,50 a 100,reventa
+2023-06-28,mujer,blusa,Gina Tricot,M,multicolor,4,3,leves,no,no,todo el año,geométrico,poliéster,50 a 100,reventa
+2023-06-28,niños,jean,Lager 157,,blanco,3,3,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-28,mujer,suéter,H&M,L,negro,3,2,no,no,leves,todo el año,animal print,poliéster,menos de 50,exportación
+2023-06-28,unisex,remera,otra o sin dato,XXL,rojo,2,3,no,no,leves,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-06-28,mujer,blusa,otra o sin dato,40,negro,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-06-28,mujer,blusa,otra o sin dato,XS,rosa,4,5,leves,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-06-28,mujer,musculosa,otra o sin dato,46,blanco,5,5,no,no,no,verano,rayado,viscosa,menos de 50,reventa
+2023-06-28,mujer,vestido,H&M,40,blanco,3,4,no,no,leves,todo el año,floreado,algodón,menos de 50,reventa
+2023-06-28,mujer,blazer,otra o sin dato,,azul,3,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-28,mujer,suéter,otra o sin dato,S,negro,3,3,no,no,leves,todo el año,sin dato,algodón,menos de 50,reventa
+2023-06-29,unisex,remera,otra o sin dato,L,gris,2,5,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-06-29,mujer,vestido,Lindex,46,blanco,3,3,no,no,no,todo el año,otro,viscosa,50 a 100,reventa
+2023-06-29,mujer,remera,otra o sin dato,48,blanco,4,4,no,no,no,todo el año,floreado,algodón,menos de 50,reventa
+2023-06-29,mujer,pantalón,otra o sin dato,,blanco,3,5,leves,no,no,todo el año,floreado,viscosa,menos de 50,exportación
+2023-06-29,hombre,pantalón,otra o sin dato,XXXL,negro,2,2,no,no,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2023-06-29,mujer,pantalón,otra o sin dato,44,gris,3,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-06-29,mujer,pollera,otra o sin dato,,verde,3,5,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-30,mujer,top,otra o sin dato,M,rojo,3,3,no,no,no,todo el año,otro,viscosa,menos de 50,reventa
+2023-06-30,hombre,camisa,otra o sin dato,44,azul,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-06-30,hombre,campera,otra o sin dato,M,gris,2,3,leves,no,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-06-30,hombre,jean,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-06-30,mujer,Winter jacket,otra o sin dato,40,rojo,3,3,no,no,no,invierno,bordado,poliéster,menos de 50,exportación
+2023-06-30,mujer,suéter,otra o sin dato,L,negro,4,4,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-06-30,hombre,pantalón,otra o sin dato,56,negro,4,4,no,no,no,todo el año,sin dato,otro o sin dato,100 o más,reventa
+2023-06-30,mujer,blusa,otra o sin dato,,amarillo,4,5,no,no,no,todo el año,rayado,algodón,menos de 50,reventa
+2023-06-30,mujer,vestido,otra o sin dato,38,blanco,3,3,no,leves,no,todo el año,bordado,poliéster,menos de 50,reventa
+2023-06-30,mujer,blazer,otra o sin dato,40,blanco,4,4,no,no,no,todo el año,rayado,algodón,100 o más,reventa
+2023-06-30,hombre,cárdigan,otra o sin dato,XL,azul,4,4,leves,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-03,unisex,calzas,otra o sin dato,S,azul,2,4,fuertes,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-03,mujer,blusa,otra o sin dato,46,multicolor,5,4,no,no,no,sin dato,animal print,poliéster,50 a 100,reventa
+2023-07-03,mujer,pantalón,otra o sin dato,38,beige,4,4,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-07-03,unisex,top,Cubus,L,gris,4,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-07-03,mujer,vestido,otra o sin dato,XXL,multicolor,4,4,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2023-07-03,hombre,camisa,otra o sin dato,L,multicolor,1,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-03,mujer,pantalón,otra o sin dato,44,blanco,4,3,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-07-03,hombre,remera,otra o sin dato,M,azul,1,1,fuertes,leves,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-04,hombre,blazer,otra o sin dato,,negro,4,3,no,no,no,sin dato,sin dato,otro o sin dato,100 o más,reventa
+2023-07-04,mujer,top,otra o sin dato,XL,blanco,4,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-07-04,niños,short,H&M,170,beige,5,5,no,no,no,verano,animal print,algodón,menos de 50,reventa
+2023-07-04,mujer,vestido,Zara,L,azul,4,3,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-07-04,mujer,vestido,Gina Tricot,38,negro,4,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2023-07-04,niños,pantalón,H&M,110,rojo,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-04,hombre,buzo con capucha,otra o sin dato,XXL,gris,3,2,no,no,no,todo el año,con logo,algodón,100 o más,reventa
+2023-07-04,niños,short,otra o sin dato,92,azul,2,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-04,mujer,musculosa,Lindex,,azul,5,5,no,no,no,verano,floreado,algodón,menos de 50,reventa
+2023-07-04,mujer,vestido,otra o sin dato,34,multicolor,4,4,no,no,no,todo el año,floreado,otro o sin dato,100 o más,reventa
+2023-07-04,mujer,vestido,H&M,40,rosa,4,4,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-07-04,niños,remera,otra o sin dato,92,azul,3,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-04,hombre,top,otra o sin dato,XL,azul,4,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-04,hombre,camisa,otra o sin dato,L,multicolor,4,3,no,no,no,sin dato,geométrico,algodón,100 o más,reventa
+2023-07-04,niños,musculosa,Lindex,,rosa,2,5,fuertes,no,no,verano,con logo,algodón,menos de 50,exportación
+2023-07-04,mujer,top,Gina Tricot,XS,beige,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-07-05,mujer,blusa,Kappahl,M,naranja,4,4,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-07-05,mujer,campera,otra o sin dato,44,multicolor,4,4,no,no,no,todo el año,geométrico,nylon,100 o más,reventa
+2023-07-05,niños,top,H&M,86,blanco,1,5,fuertes,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2023-07-05,mujer,top,Kappahl,110,negro,3,5,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-07-05,hombre,camisa,otra o sin dato,L,multicolor,5,5,no,no,no,todo el año,otro,algodón,100 o más,reventa
+2023-07-05,mujer,buzo con capucha,otra o sin dato,S,verde,1,1,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-05,mujer,blusa,otra o sin dato,S,multicolor,4,4,no,no,no,sin dato,geométrico,viscosa,50 a 100,reventa
+2023-07-05,mujer,blazer,otra o sin dato,34,marrón,4,4,no,no,no,todo el año,rayado,poliéster,100 o más,reventa
+2023-07-05,mujer,pantalón,otra o sin dato,S,negro,3,3,no,no,no,sin dato,otro,poliéster,menos de 50,exportación
+2023-07-05,mujer,Night gown,otra o sin dato,XXL,negro,4,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-07-06,mujer,blusa,otra o sin dato,XS,blanco,5,5,no,no,no,sin dato,rayado,poliéster,50 a 100,reventa
+2023-07-06,mujer,remera,otra o sin dato,48,negro,2,2,no,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2023-07-06,niños,cárdigan,otra o sin dato,170,rosa,3,2,no,no,no,todo el año,otro,acrílico,menos de 50,exportación
+2023-07-06,mujer,jean,Lindex,48,azul,4,4,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-07-06,mujer,camisa,otra o sin dato,,azul,5,5,no,no,no,todo el año,rayado,viscosa,menos de 50,reventa
+2023-07-06,mujer,jean,Gina Tricot,S,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-06,mujer,calzas,otra o sin dato,S,rosa,4,4,no,no,no,sin dato,bordado,poliéster,50 a 100,reventa
+2023-07-06,mujer,vestido,otra o sin dato,M,multicolor,5,4,no,no,no,sin dato,floreado,otro o sin dato,100 o más,reventa
+2023-07-06,unisex,Training top,otra o sin dato,XXL,negro,3,4,no,no,no,sin dato,bordado,poliéster,100 o más,reventa
+2023-07-06,unisex,calzas,otra o sin dato,,multicolor,4,3,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-07-06,mujer,vestido,otra o sin dato,,negro,2,5,fuertes,no,fuertes,todo el año,rayado,algodón,menos de 50,exportación
+2023-07-07,mujer,suéter,otra o sin dato,M,blanco,4,3,leves,no,no,invierno,sin dato,otro o sin dato,100 o más,reventa
+2023-07-07,hombre,suéter,otra o sin dato,XL,negro,2,4,leves,no,no,otoño,bordado,algodón,100 o más,reventa
+2023-07-07,niños,top,Zara,92,negro,5,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-07,mujer,campera,otra o sin dato,S,azul,4,5,leves,no,no,otoño,sin dato,otro o sin dato,100 o más,reventa
+2023-07-07,mujer,pantalón,otra o sin dato,,beige,4,3,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-07,mujer,vestido,otra o sin dato,44,negro,3,3,no,no,no,invierno,sin dato,poliéster,menos de 50,exportación
+2023-07-07,niños,suéter,otra o sin dato,98,azul,3,3,no,no,no,todo el año,animal print,acrílico,menos de 50,exportación
+2023-07-07,mujer,suéter,otra o sin dato,S,rosa,4,4,no,no,no,otoño,sin dato,algodón,100 o más,reventa
+2023-07-07,hombre,camisa,otra o sin dato,44,azul,3,5,no,leves,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2023-07-07,niños,top,Zara,86,beige,4,4,no,no,no,todo el año,rayado,poliéster,menos de 50,reventa
+2023-07-07,mujer,cárdigan,otra o sin dato,M,negro,4,3,no,no,no,todo el año,geométrico,algodón,100 o más,reventa
+2023-07-07,mujer,Tunic,Kappahl,44,azul,3,5,leves,no,leves,todo el año,bordado,algodón,menos de 50,otro
+2023-07-07,mujer,vestido,otra o sin dato,,azul,4,5,no,no,no,todo el año,rayado,algodón,100 o más,reventa
+2023-07-07,mujer,cárdigan,otra o sin dato,M,blanco,4,3,no,no,no,otoño,sin dato,algodón,100 o más,reventa
+2023-07-07,mujer,suéter,otra o sin dato,S,beige,5,3,no,no,no,otoño,bordado,algodón,100 o más,reventa
+2023-07-07,niños,vestido,Kappahl,86,violeta,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-07-07,mujer,suéter,otra o sin dato,M,negro,4,3,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-07-10,mujer,top,otra o sin dato,M,marrón,3,5,no,leves,no,todo el año,geométrico,viscosa,menos de 50,exportación
+2023-07-10,mujer,top,otra o sin dato,,blanco,2,1,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-07-10,mujer,top,otra o sin dato,S,azul,5,4,no,no,no,todo el año,geométrico,poliéster,50 a 100,reventa
+2023-07-10,hombre,camisa,otra o sin dato,,azul,4,3,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-07-10,mujer,vestido,otra o sin dato,M,rosa,5,3,no,no,no,sin dato,encaje,otro o sin dato,50 a 100,reventa
+2023-07-10,mujer,top,otra o sin dato,M,multicolor,4,5,no,no,no,todo el año,rayado,poliéster,50 a 100,reventa
+2023-07-10,mujer,blazer,Zara,L,blanco,2,5,fuertes,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-07-10,mujer,remera,H&M,XL,marrón,5,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-10,niños,Winter jacket,Kappahl,170,verde,3,5,no,no,no,invierno,sin dato,poliéster,50 a 100,reventa
+2023-07-10,mujer,vestido,otra o sin dato,XS,negro,4,5,no,no,no,sin dato,lunares,viscosa,50 a 100,reventa
+2023-07-10,niños,top,H&M,104,rosa,5,5,no,no,no,todo el año,lunares,algodón,menos de 50,reventa
+2023-07-10,mujer,top,H&M,M,negro,5,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-10,hombre,camisa,Hamton Republic (Kappahl),XL,turquesa,4,2,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-07-10,niños,top,H&M,98,rosa,5,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-10,niños,musculosa,otra o sin dato,128,gris,4,5,leves,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-10,hombre,camisa,Zara,L,marrón,4,3,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-07-10,mujer,vestido,otra o sin dato,40,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-10,hombre,top,otra o sin dato,M,blanco,5,4,no,no,no,todo el año,con logo,otro o sin dato,menos de 50,reventa
+2023-07-10,hombre,campera,otra o sin dato,40,multicolor,3,4,leves,no,no,sin dato,bordado,poliéster,100 o más,reventa
+2023-07-11,mujer,pantalón,otra o sin dato,,marrón,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-11,mujer,pollera,otra o sin dato,M,negro,4,3,no,no,no,todo el año,Metallic,viscosa,50 a 100,reventa
+2023-07-11,unisex,jean,Levi'S,XS,azul,3,4,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-11,unisex,jean,otra o sin dato,S,azul,5,4,no,no,no,todo el año,sin dato,otro o sin dato,100 o más,reventa
+2023-07-11,hombre,top,otra o sin dato,M,azul,2,5,fuertes,no,leves,todo el año,rayado,algodón,menos de 50,exportación
+2023-07-11,mujer,pantalón,Lindex,36,gris,3,5,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-11,mujer,vestido,otra o sin dato,40,negro,2,4,no,no,fuertes,todo el año,floreado,viscosa,menos de 50,exportación
+2023-07-11,mujer,remera,Zara,M,verde,5,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-11,mujer,pantalón,H&M,M,negro,5,3,no,no,no,todo el año,geométrico,viscosa,menos de 50,reventa
+2023-07-11,mujer,musculosa,H&M,38,negro,3,5,no,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-07-11,mujer,blusa,otra o sin dato,42,multicolor,5,3,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-07-11,unisex,jean,otra o sin dato,XL,azul,5,3,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-11,mujer,pantalón,otra o sin dato,44,negro,4,5,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-07-11,mujer,pantalón,otra o sin dato,38,multicolor,4,2,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-07-11,hombre,camisa,otra o sin dato,L,azul,4,5,leves,no,no,verano,sin dato,algodón,menos de 50,reventa
+2023-07-12,hombre,blazer,otra o sin dato,,azul,2,2,fuertes,fuertes,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-07-12,mujer,Night gown,otra o sin dato,,blanco,5,4,no,no,no,sin dato,rayado,algodón,100 o más,reventa
+2023-07-12,mujer,Pajamas,otra o sin dato,XS,blanco,4,3,no,no,no,sin dato,geométrico,algodón,menos de 50,reventa
+2023-07-12,mujer,pantalón,Mywear (Ica),L,negro,4,5,no,no,no,todo el año,sin dato,viscosa,menos de 50,reventa
+2023-07-12,mujer,Pajamas,Mywear (Ica),XS,blanco,5,3,no,no,no,sin dato,lunares,viscosa,50 a 100,reventa
+2023-07-12,hombre,pantalón,otra o sin dato,98,azul,5,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-12,mujer,camisa,H&M,S,blanco,4,4,leves,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-12,mujer,Pajamas,otra o sin dato,40,azul,4,4,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-12,hombre,camisa,otra o sin dato,,rosa,2,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-12,mujer,vestido,H&M,38,verde,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-12,mujer,remera,H&M,XL,verde,5,5,no,no,no,todo el año,bordado,algodón,menos de 50,reventa
+2023-07-12,niños,short,otra o sin dato,104,azul,3,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-12,mujer,blazer,Esprit,44,negro,4,3,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-07-12,mujer,top,otra o sin dato,L,gris,4,4,no,no,no,todo el año,sin dato,viscosa,menos de 50,reventa
+2023-07-12,mujer,remera,Kappahl,48,rosa,4,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-12,mujer,Pajamas,Mywear (Ica),L,negro,5,4,no,no,leves,sin dato,floreado,otro o sin dato,50 a 100,reventa
+2023-07-13,mujer,remera,otra o sin dato,38,multicolor,4,5,no,no,no,todo el año,otro,poliéster,100 o más,reventa
+2023-07-13,mujer,blusa,otra o sin dato,,blanco,4,4,no,no,no,sin dato,sin dato,otro o sin dato,menos de 50,reventa
+2023-07-13,mujer,vestido,otra o sin dato,L,negro,4,4,no,no,no,sin dato,rayado,poliéster,50 a 100,reventa
+2023-07-13,niños,top,otra o sin dato,110,blanco,5,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-13,mujer,vestido,otra o sin dato,M,violeta,4,4,no,no,no,sin dato,bordado,poliéster,100 o más,reventa
+2023-07-13,mujer,suéter,otra o sin dato,,blanco,3,5,leves,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-13,mujer,suéter,otra o sin dato,42,gris,4,5,no,no,no,primavera,sin dato,algodón,100 o más,reventa
+2023-07-13,mujer,vestido,Indiska,46,negro,4,5,no,no,no,sin dato,floreado,viscosa,100 o más,reventa
+2023-07-13,mujer,vestido,otra o sin dato,XXL,multicolor,5,4,no,no,no,sin dato,floreado,otro o sin dato,50 a 100,reventa
+2023-07-13,mujer,musculosa,Lindex,M,blanco,3,5,leves,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-07-13,niños,buzo con capucha,H&M,110,rosa,3,3,no,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2023-07-13,mujer,vestido,otra o sin dato,M,violeta,4,5,no,no,no,sin dato,lunares,viscosa,100 o más,reventa
+2023-07-13,mujer,musculosa,otra o sin dato,,azul,3,5,no,no,no,todo el año,floreado,viscosa,menos de 50,reventa
+2023-07-13,mujer,camisa,otra o sin dato,36,multicolor,4,4,no,no,no,sin dato,geométrico,algodón,100 o más,reventa
+2023-07-13,hombre,pantalón,otra o sin dato,,negro,4,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-14,mujer,pantalón,otra o sin dato,,gris,2,2,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-07-14,mujer,suéter,otra o sin dato,,rosa,5,5,no,no,no,todo el año,brillos,nylon,menos de 50,reventa
+2023-07-14,hombre,jean,otra o sin dato,56,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-14,hombre,campera,otra o sin dato,XXL,verde,3,4,no,no,no,todo el año,a cuadros,poliéster,100 o más,reventa
+2023-07-17,mujer,vestido,otra o sin dato,,rojo,5,4,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-07-17,mujer,vestido,otra o sin dato,46,marrón,5,4,no,no,no,sin dato,floreado,algodón,50 a 100,reventa
+2023-07-17,mujer,blusa,otra o sin dato,38,blanco,4,5,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-07-17,mujer,Tunic,Zara,S,violeta,3,3,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2023-07-17,mujer,top,otra o sin dato,M,negro,4,5,no,no,leves,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-07-17,mujer,vestido,H&M,36,negro,5,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2023-07-17,unisex,Outerwear,otra o sin dato,L,negro,4,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-17,mujer,top,otra o sin dato,S,blanco,5,5,no,no,no,todo el año,geométrico,viscosa,menos de 50,reventa
+2023-07-17,mujer,blusa,otra o sin dato,38,gris,4,4,leves,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-17,hombre,short,otra o sin dato,34,gris,4,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-07-17,mujer,top,otra o sin dato,XXL,negro,4,3,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-07-17,mujer,blusa,otra o sin dato,34,negro,4,5,leves,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-17,hombre,Outerwear,otra o sin dato,M,verde,2,3,fuertes,no,no,todo el año,otro,algodón,50 a 100,exportación
+2023-07-17,mujer,top,otra o sin dato,XL,negro,3,5,fuertes,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-17,mujer,blusa,otra o sin dato,S,marrón,4,3,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-07-17,mujer,vestido,otra o sin dato,XL,negro,4,5,no,no,no,sin dato,brillos,elastano,50 a 100,reventa
+2023-07-17,niños,top,Cubus,134,negro,4,5,leves,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2023-07-17,mujer,top,Kappahl,M,multicolor,4,5,no,no,no,sin dato,otro,otro o sin dato,50 a 100,reventa
+2023-07-18,mujer,Pajamas,otra o sin dato,L,marrón,4,4,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-07-18,mujer,blusa,H&M,36,negro,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-18,hombre,pantalón,otra o sin dato,,marrón,5,4,leves,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-18,niños,pantalón,Zara,80,rosa,3,1,no,no,no,todo el año,lunares,poliéster,50 a 100,exportación
+2023-07-18,mujer,Robe,Lindex,S,rosa,4,4,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-18,mujer,vestido,otra o sin dato,36,negro,3,5,no,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-07-18,mujer,Pajamas,H&M,M,azul,4,3,no,no,no,sin dato,floreado,algodón,menos de 50,reventa
+2023-07-18,niños,remera,Mywear (Ica),68,blanco,3,3,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-07-18,mujer,Pajamas,otra o sin dato,54,blanco,5,3,no,no,no,sin dato,floreado,algodón,50 a 100,reventa
+2023-07-18,mujer,blusa,H&M,36,rojo,5,4,no,no,no,sin dato,rayado,poliéster,50 a 100,reventa
+2023-07-18,mujer,vestido,otra o sin dato,,multicolor,5,4,no,no,no,sin dato,geométrico,poliéster,50 a 100,reventa
+2023-07-18,mujer,blusa,H&M,S,blanco,5,4,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-07-18,mujer,pantalón,H&M,36,multicolor,4,3,no,no,no,sin dato,geométrico,poliéster,50 a 100,reventa
+2023-07-18,mujer,Night gown,otra o sin dato,,negro,5,4,no,no,no,sin dato,encaje,poliéster,100 o más,reventa
+2023-07-19,mujer,top,H&M,M,marrón,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-19,mujer,vestido,otra o sin dato,44,amarillo,5,5,no,no,no,verano,otro,poliéster,100 o más,reventa
+2023-07-19,hombre,camisa,otra o sin dato,,azul,3,4,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-07-19,mujer,remera,otra o sin dato,XL,azul,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-19,mujer,camisa,otra o sin dato,XL,blanco,2,3,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-07-20,mujer,remera,otra o sin dato,,azul,2,2,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-20,mujer,remera,otra o sin dato,S,verde,2,5,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-07-20,mujer,suéter,otra o sin dato,,negro,3,2,no,no,no,todo el año,sin dato,acrílico,50 a 100,exportación
+2023-07-20,mujer,pantalón,otra o sin dato,50,azul,3,4,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-07-20,mujer,top,otra o sin dato,,azul,1,3,fuertes,no,no,verano,lunares,viscosa,menos de 50,exportación
+2023-07-20,unisex,remera,otra o sin dato,M,azul,3,3,leves,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-07-20,mujer,buzo con capucha,H&M,XL,negro,1,2,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-20,mujer,suéter,otra o sin dato,XXL,negro,3,1,no,no,no,todo el año,otro,algodón,50 a 100,exportación
+2023-07-20,mujer,remera,otra o sin dato,XS,rojo,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-21,mujer,top,otra o sin dato,S,rojo,5,4,no,no,no,sin dato,bordado,poliéster,100 o más,reventa
+2023-07-21,hombre,remera,otra o sin dato,M,gris,3,1,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-07-21,niños,top,H&M,110,violeta,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-21,mujer,vestido,Kappahl,,multicolor,5,4,no,no,no,todo el año,floreado,viscosa,100 o más,reventa
+2023-07-21,mujer,vestido,otra o sin dato,XL,multicolor,5,4,no,no,no,todo el año,geométrico,viscosa,100 o más,reventa
+2023-07-21,mujer,vestido,otra o sin dato,L,multicolor,5,4,no,no,no,sin dato,floreado,algodón,100 o más,reventa
+2023-07-21,niños,top,otra o sin dato,,rosa,2,3,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-07-21,mujer,remera,H&M,M,azul,5,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-24,mujer,pollera,otra o sin dato,,blanco,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-24,mujer,pollera,otra o sin dato,50,marrón,5,3,no,no,no,todo el año,sin dato,viscosa,menos de 50,reventa
+2023-07-24,mujer,Training top,otra o sin dato,146,azul,3,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-07-24,mujer,Tunic,otra o sin dato,S,multicolor,5,5,no,no,no,verano,otro,poliéster,100 o más,reventa
+2023-07-24,mujer,musculosa,otra o sin dato,XS,verde,3,2,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-07-24,unisex,suéter,otra o sin dato,M,gris,3,2,leves,no,no,todo el año,con logo,algodón,50 a 100,exportación
+2023-07-24,unisex,Training top,otra o sin dato,38,blanco,4,4,no,no,no,todo el año,rayado,poliéster,50 a 100,reventa
+2023-07-25,mujer,top,otra o sin dato,M,multicolor,5,4,no,no,no,todo el año,otro,viscosa,50 a 100,reventa
+2023-07-25,mujer,top,Lindex,L,negro,4,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-25,mujer,top,otra o sin dato,,azul,3,3,no,no,no,sin dato,sin dato,algodón,menos de 50,reciclaje
+2023-07-25,unisex,buzo con capucha,otra o sin dato,M,negro,3,2,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-07-25,unisex,suéter,otra o sin dato,,multicolor,3,4,no,no,no,todo el año,rayado,acrílico,100 o más,reventa
+2023-07-25,hombre,camisa,otra o sin dato,M,blanco,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-07-25,mujer,top,otra o sin dato,M,blanco,2,3,fuertes,no,no,todo el año,sin dato,viscosa,menos de 50,reventa
+2023-07-25,mujer,remera,otra o sin dato,,blanco,3,3,leves,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-07-25,mujer,pantalón,otra o sin dato,,negro,2,3,no,leves,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-07-25,mujer,pollera,otra o sin dato,S,negro,4,4,no,no,no,todo el año,lunares,otro o sin dato,100 o más,reventa
+2023-07-25,mujer,top,H&M,XS,rosa,5,3,no,no,no,todo el año,sin dato,viscosa,menos de 50,reventa
+2023-07-25,mujer,top,H&M,,negro,4,4,leves,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2023-07-25,mujer,suéter,otra o sin dato,M,verde,4,4,no,no,no,todo el año,rayado,poliéster,50 a 100,reventa
+2023-07-25,mujer,top,otra o sin dato,L,rosa,3,5,no,no,no,sin dato,otro,algodón,menos de 50,exportación
+2023-07-26,mujer,blusa,otra o sin dato,40,blanco,4,5,no,no,no,sin dato,rayado,algodón,menos de 50,reventa
+2023-07-26,unisex,Training top,otra o sin dato,M,verde,4,5,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-07-26,mujer,Training top,otra o sin dato,36,rojo,5,5,no,no,no,sin dato,con logo,poliéster,50 a 100,reventa
+2023-07-26,niños,pantalón,Lindex,98,azul,1,2,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-07-26,mujer,blusa,otra o sin dato,38,multicolor,5,5,no,no,no,sin dato,rayado,algodón,100 o más,reventa
+2023-07-26,unisex,Training top,otra o sin dato,M,gris,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-26,mujer,top,otra o sin dato,36,negro,3,4,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2023-07-26,mujer,calzas,otra o sin dato,S,gris,4,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-07-27,niños,calzas,H&M,134,negro,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-27,mujer,jean,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-07-27,mujer,musculosa,otra o sin dato,,negro,3,5,no,no,no,todo el año,sin dato,nylon,50 a 100,reventa
+2023-07-27,mujer,pantalón,H&M,S,rojo,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-07-27,mujer,jean,H&M,38,negro,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-07-27,mujer,vestido,otra o sin dato,L,azul,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-27,mujer,cárdigan,Isolde,L,azul,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-27,mujer,vestido,otra o sin dato,,blanco,5,5,no,no,no,todo el año,floreado,poliéster,100 o más,reventa
+2023-07-27,hombre,suéter,otra o sin dato,L,azul,3,2,no,no,no,todo el año,sin dato,lana,menos de 50,exportación
+2023-07-27,hombre,campera,otra o sin dato,L,negro,1,3,no,leves,no,otoño,a cuadros,algodón,menos de 50,exportación
+2023-07-27,hombre,Outerwear,otra o sin dato,M,azul,3,5,fuertes,no,no,otoño,bordado,poliéster,menos de 50,exportación
+2023-07-28,mujer,top,otra o sin dato,XL,rosa,5,2,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-07-28,hombre,Outerwear,otra o sin dato,54,azul,1,1,leves,no,no,otoño,con logo,nylon,menos de 50,otro
+2023-07-28,mujer,pantalón,H&M,38,verde,5,3,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-07-28,mujer,remera,otra o sin dato,S,azul,5,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-07-31,niños,vestido,H&M,122,rosa,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-07-31,hombre,camisa,otra o sin dato,S,blanco,3,5,fuertes,no,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2023-07-31,hombre,Training top,otra o sin dato,S,amarillo,3,5,fuertes,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2023-07-31,mujer,campera,otra o sin dato,42,verde,4,5,leves,no,no,otoño,sin dato,poliéster,100 o más,reventa
+2023-08-01,hombre,Winter jacket,Mywear (Ica),XXL,azul,2,5,fuertes,no,no,invierno,sin dato,algodón,menos de 50,exportación
+2023-08-01,mujer,cárdigan,otra o sin dato,,violeta,3,3,no,no,no,sin dato,sin dato,otro o sin dato,menos de 50,reciclaje
+2023-08-01,mujer,remera,otra o sin dato,M,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-01,mujer,remera,Levi'S,XS,negro,4,5,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2023-08-01,mujer,remera,Gina Tricot,S,blanco,3,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-08-01,niños,pantalón,H&M,158,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-01,hombre,camisa,otra o sin dato,XXL,rojo,3,5,fuertes,no,leves,sin dato,otro,algodón,menos de 50,reciclaje
+2023-08-02,mujer,short,otra o sin dato,34,azul,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-08-02,mujer,Training top,otra o sin dato,S,rojo,4,5,no,no,leves,todo el año,con logo,poliéster,menos de 50,reventa
+2023-08-03,hombre,camisa,otra o sin dato,,blanco,3,5,leves,no,no,todo el año,bordado,algodón,menos de 50,reventa
+2023-08-03,mujer,pollera,Lindex,170,negro,3,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-08-03,hombre,short,otra o sin dato,L,negro,3,2,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-08-04,mujer,camisa,otra o sin dato,M,rosa,5,5,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2023-08-04,mujer,Robe,otra o sin dato,38,negro,3,5,no,no,no,invierno,sin dato,lana,50 a 100,reventa
+2023-08-04,mujer,top,otra o sin dato,,gris,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-04,unisex,top,otra o sin dato,L,negro,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-04,mujer,chaleco,Zara,S,gris,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-08-04,niños,short,Hamton Republic (Kappahl),158,beige,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-08-04,niños,suéter,H&M,134,negro,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-04,mujer,pantalón,Lindex,L,negro,1,3,no,fuertes,leves,todo el año,animal print,algodón,menos de 50,exportación
+2023-08-07,mujer,remera,Isolde,XL,rosa,3,3,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-08-07,hombre,camisa,otra o sin dato,M,blanco,3,2,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-08-07,mujer,musculosa,H&M,S,negro,4,5,no,no,no,verano,sin dato,poliéster,menos de 50,reventa
+2023-08-07,mujer,Pajamas,Gina Tricot,S,blanco,3,5,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-08-08,mujer,remera,Zara,M,blanco,2,3,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-08,mujer,pantalón,otra o sin dato,38,marrón,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-08-08,mujer,camisa,Gina Tricot,36,blanco,3,3,leves,no,no,todo el año,sin dato,viscosa,50 a 100,exportación
+2023-08-08,mujer,pantalón,otra o sin dato,,verde,5,5,no,no,no,todo el año,rayado,poliéster,50 a 100,reventa
+2023-08-09,unisex,Winter trousers,otra o sin dato,XL,rojo,5,5,no,no,no,invierno,sin dato,nylon,100 o más,reventa
+2023-08-09,mujer,jean,Gina Tricot,M,azul,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-09,unisex,Outerwear,otra o sin dato,XL,negro,3,5,leves,no,no,otoño,bordado,poliéster,menos de 50,exportación
+2023-08-09,hombre,top,otra o sin dato,,blanco,5,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-08-09,hombre,suéter,otra o sin dato,XL,verde,3,5,leves,leves,no,todo el año,rayado,otro o sin dato,menos de 50,exportación
+2023-08-09,mujer,pantalón,otra o sin dato,,negro,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-08-09,unisex,remera,otra o sin dato,L,negro,3,3,leves,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-08-09,hombre,buzo con capucha,H&M,M,negro,4,5,no,no,no,otoño,sin dato,poliéster,menos de 50,reventa
+2023-08-10,mujer,vestido,otra o sin dato,,azul,3,3,leves,no,no,todo el año,sin dato,viscosa,menos de 50,exportación
+2023-08-10,hombre,remera,otra o sin dato,L,negro,3,5,no,fuertes,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-08-10,mujer,vestido,otra o sin dato,S,negro,3,4,leves,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-08-10,mujer,musculosa,otra o sin dato,,beige,3,4,leves,no,no,verano,rayado,algodón,menos de 50,exportación
+2023-08-10,mujer,camisa,Lindex,44,azul,3,3,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-08-10,mujer,cárdigan,Kappahl,L,negro,2,4,no,no,no,todo el año,sin dato,viscosa,menos de 50,otro
+2023-08-10,mujer,camisa,otra o sin dato,S,violeta,3,3,no,no,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2023-08-10,mujer,Winter jacket,otra o sin dato,40,marrón,3,3,fuertes,no,no,invierno,con logo,nylon,menos de 50,exportación
+2023-08-11,mujer,top,otra o sin dato,,negro,3,4,no,no,no,todo el año,sin dato,seda,50 a 100,reventa
+2023-08-11,mujer,vestido,Indiska,S,azul,2,2,no,no,no,todo el año,lunares,viscosa,50 a 100,exportación
+2023-08-11,mujer,calzas,otra o sin dato,S,azul,3,3,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2023-08-11,mujer,blusa,Lindex,M,negro,3,3,no,no,no,todo el año,floreado,viscosa,50 a 100,exportación
+2023-08-11,mujer,top,Lindex,46,negro,2,2,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-08-11,mujer,pantalón,otra o sin dato,34,marrón,5,5,no,no,leves,todo el año,sin dato,poliéster,100 o más,reventa
+2023-08-14,mujer,top,H&M,S,negro,5,5,no,no,no,todo el año,Metallic,nylon,50 a 100,reventa
+2023-08-14,mujer,top,otra o sin dato,XS,amarillo,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reciclaje
+2023-08-14,hombre,pollera,otra o sin dato,XL,gris,1,1,fuertes,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-08-15,mujer,blusa,Isolde,XXL,negro,5,5,no,no,no,todo el año,otro,viscosa,50 a 100,reventa
+2023-08-15,niños,buzo con capucha,otra o sin dato,128,negro,3,2,leves,no,no,todo el año,con logo,algodón,50 a 100,exportación
+2023-08-15,niños,campera,H&M,98,verde,1,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-08-15,mujer,vestido,H&M,46,negro,5,5,no,no,no,todo el año,animal print,poliéster,menos de 50,reventa
+2023-08-15,mujer,short,otra o sin dato,44,azul,3,3,no,no,leves,todo el año,sin dato,viscosa,menos de 50,exportación
+2023-08-15,mujer,top,otra o sin dato,XXL,azul,3,2,leves,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-08-16,niños,top,Lindex,128,rosa,2,3,no,no,no,todo el año,Metallic,algodón,menos de 50,reventa
+2023-08-16,niños,top,otra o sin dato,128,negro,2,1,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-08-16,mujer,suéter,Gina Tricot,S,blanco,2,3,leves,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-16,mujer,blusa,otra o sin dato,XL,blanco,2,5,no,no,fuertes,todo el año,bordado,poliéster,menos de 50,reventa
+2023-08-16,mujer,pollera,Lager 157,S,negro,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-16,mujer,musculosa,otra o sin dato,146,negro,3,2,no,no,no,todo el año,otro,algodón,50 a 100,exportación
+2023-08-16,mujer,jean,otra o sin dato,S,azul,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-16,mujer,suéter,H&M,M,gris,3,3,no,no,no,todo el año,sin dato,algodón,50 a 100,exportación
+2023-08-17,mujer,remera,otra o sin dato,L,blanco,2,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-17,mujer,top,Lindex,L,negro,5,5,no,no,no,todo el año,floreado,algodón,50 a 100,reventa
+2023-08-17,mujer,vestido,otra o sin dato,M,rosa,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-08-17,mujer,top,otra o sin dato,XL,blanco,1,5,no,fuertes,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-17,mujer,short,H&M,46,beige,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-08-17,mujer,remera,otra o sin dato,L,rosa,3,3,leves,no,no,todo el año,floreado,algodón,menos de 50,reciclaje
+2023-08-18,mujer,jean,otra o sin dato,42,azul,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-18,niños,musculosa,H&M,146,rosa,2,2,no,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2023-08-21,mujer,blusa,otra o sin dato,,azul,5,5,no,no,no,todo el año,lunares,poliéster,100 o más,reventa
+2023-08-21,mujer,top,H&M,S,negro,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-21,unisex,calzas,otra o sin dato,36,rosa,2,4,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-08-21,mujer,top,H&M,L,negro,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-08-21,mujer,pollera,otra o sin dato,S,verde,5,5,no,no,no,todo el año,floreado,viscosa,100 o más,reventa
+2023-08-22,mujer,remera,Indiska,L,blanco,2,5,no,no,no,todo el año,otro,viscosa,50 a 100,reventa
+2023-08-22,niños,top,Kappahl,86,blanco,2,5,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-08-22,mujer,top,Lindex,,verde,2,5,leves,no,no,todo el año,rayado,algodón,menos de 50,reciclaje
+2023-08-22,mujer,top,Kappahl,S,beige,3,2,no,no,no,todo el año,sin dato,viscosa,menos de 50,otro
+2023-08-22,mujer,suéter,otra o sin dato,,azul,4,5,leves,no,no,todo el año,otro,algodón,100 o más,reventa
+2023-08-22,mujer,remera,otra o sin dato,S,rosa,3,3,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-08-23,mujer,vestido,otra o sin dato,,verde,3,5,no,no,no,sin dato,otro,viscosa,100 o más,reventa
+2023-08-23,mujer,pollera,Zara,L,rojo,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-08-23,mujer,vestido,otra o sin dato,L,beige,5,5,no,no,no,todo el año,animal print,viscosa,50 a 100,reventa
+2023-08-23,niños,top,otra o sin dato,110,negro,2,2,no,no,no,sin dato,otro,algodón,menos de 50,reventa
+2023-08-23,mujer,blusa,otra o sin dato,40,negro,5,5,no,no,no,todo el año,sin dato,viscosa,100 o más,reventa
+2023-08-23,mujer,musculosa,otra o sin dato,M,violeta,3,3,leves,no,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2023-08-23,mujer,top,otra o sin dato,S,blanco,2,5,leves,no,no,verano,sin dato,algodón,menos de 50,reciclaje
+2023-08-23,hombre,camisa,otra o sin dato,XL,azul,2,5,leves,no,no,sin dato,rayado,viscosa,menos de 50,reciclaje
+2023-08-23,hombre,jean,otra o sin dato,L,azul,2,5,leves,leves,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-24,mujer,suéter,otra o sin dato,,rosa,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-08-24,mujer,pantalón,otra o sin dato,,negro,3,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-24,mujer,pollera,otra o sin dato,38,marrón,3,2,leves,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-08-24,mujer,vestido,otra o sin dato,,negro,3,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-24,mujer,vestido,otra o sin dato,46,blanco,5,5,no,no,no,todo el año,floreado,poliéster,100 o más,reventa
+2023-08-24,niños,remera,otra o sin dato,M,blanco,3,3,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-08-25,niños,short,otra o sin dato,92,verde,3,1,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-08-25,mujer,suéter,otra o sin dato,,blanco,2,5,fuertes,no,no,sin dato,sin dato,algodón,menos de 50,reciclaje
+2023-08-25,mujer,Training top,otra o sin dato,,negro,5,5,no,no,no,sin dato,otro,nylon,50 a 100,reventa
+2023-08-25,niños,remera,otra o sin dato,134,azul,3,4,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-08-25,mujer,remera,otra o sin dato,L,negro,2,5,leves,no,no,sin dato,otro,nylon,menos de 50,exportación
+2023-08-25,mujer,camisa,H&M,S,beige,3,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-08-25,mujer,camisa,otra o sin dato,M,gris,4,4,leves,no,no,todo el año,sin dato,algodón,50 a 100,exportación
+2023-08-25,niños,jean,otra o sin dato,134,azul,3,5,no,fuertes,no,todo el año,sin dato,algodón,menos de 50,otro
+2023-08-25,niños,pantalón,Mywear (Ica),104,gris,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2023-08-25,niños,top,otra o sin dato,164,blanco,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-08-25,mujer,remera,H&M,S,blanco,2,5,leves,no,no,sin dato,otro,algodón,menos de 50,reciclaje
+2023-08-28,mujer,suéter,otra o sin dato,,multicolor,3,4,leves,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-08-28,niños,campera,otra o sin dato,,azul,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-08-28,mujer,Winter trousers,otra o sin dato,40,negro,3,5,leves,leves,no,todo el año,otro,poliéster,menos de 50,exportación
+2023-08-28,mujer,pantalón,otra o sin dato,,negro,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-08-28,mujer,vestido,otra o sin dato,L,azul,3,4,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2023-08-28,niños,top,H&M,62,blanco,3,3,leves,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-08-28,niños,top,otra o sin dato,80,gris,5,5,no,no,no,sin dato,otro,algodón,50 a 100,reventa
+2023-08-28,mujer,jean,otra o sin dato,42,beige,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-08-29,mujer,pollera,otra o sin dato,,rosa,3,5,no,no,leves,todo el año,floreado,viscosa,menos de 50,reventa
+2023-08-29,mujer,Outerwear,otra o sin dato,38,blanco,3,5,leves,no,no,primavera,sin dato,poliéster,50 a 100,reventa
+2023-08-30,hombre,remera,otra o sin dato,XXL,rojo,2,5,no,no,no,sin dato,otro,algodón,menos de 50,reventa
+2023-08-30,mujer,top,otra o sin dato,,negro,2,2,no,no,no,todo el año,floreado,poliéster,menos de 50,reciclaje
+2023-08-30,niños,remera,Kappahl,134,naranja,3,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-08-30,mujer,top,Lindex,S,azul,2,5,no,no,no,sin dato,floreado,viscosa,menos de 50,reciclaje
+2023-08-30,mujer,vestido,otra o sin dato,,negro,5,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-08-30,mujer,blusa,H&M,34,rojo,3,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-08-30,mujer,vestido,otra o sin dato,S,negro,4,3,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-08-31,mujer,blazer,otra o sin dato,,rosa,5,5,leves,no,no,todo el año,sin dato,viscosa,100 o más,reventa
+2023-08-31,mujer,suéter,otra o sin dato,XS,blanco,5,5,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-08-31,mujer,camisa,otra o sin dato,XL,azul,5,5,no,no,no,sin dato,otro,algodón,50 a 100,reventa
+2023-08-31,hombre,camisa,otra o sin dato,,gris,5,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-09-01,niños,top,H&M,68,blanco,4,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-09-01,mujer,blazer,Only,42,rosa,2,5,fuertes,no,leves,verano,sin dato,poliéster,menos de 50,exportación
+2023-09-01,mujer,vestido,Lindex,122,sin dato,2,5,leves,no,no,sin dato,otro,algodón,menos de 50,reciclaje
+2023-09-01,mujer,remera,otra o sin dato,L,rosa,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-01,unisex,campera,otra o sin dato,M,rojo,4,5,leves,no,no,todo el año,otro,poliéster,100 o más,reventa
+2023-09-04,mujer,remera,Lindex,S,verde,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-09-04,mujer,Night gown,otra o sin dato,,negro,3,3,no,no,no,todo el año,sin dato,viscosa,menos de 50,exportación
+2023-09-04,mujer,jean,otra o sin dato,34,azul,4,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-04,mujer,jean,otra o sin dato,,negro,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-04,mujer,top,otra o sin dato,,amarillo,1,1,leves,no,no,todo el año,sin dato,viscosa,menos de 50,exportación
+2023-09-05,mujer,top,Esprit,L,rosa,3,2,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-05,mujer,top,otra o sin dato,,naranja,5,5,no,no,no,todo el año,Transparent,poliéster,menos de 50,reventa
+2023-09-06,mujer,jean,otra o sin dato,,azul,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-06,mujer,short,Gina Tricot,56,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-09-07,mujer,top,otra o sin dato,S,blanco,1,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-09-07,niños,campera,otra o sin dato,,azul,2,2,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-09-07,mujer,remera,otra o sin dato,S,azul,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-09-07,niños,top,Lindex,56,blanco,1,5,leves,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-09-08,mujer,camisa,Only,36,negro,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-09-08,mujer,blusa,otra o sin dato,L,violeta,2,5,leves,no,no,todo el año,encaje,algodón,menos de 50,exportación
+2023-09-11,mujer,pollera,otra o sin dato,,rojo,2,2,no,no,leves,todo el año,otro,otro o sin dato,50 a 100,reventa
+2023-09-11,mujer,vestido,Indiska,S,rojo,3,4,no,leves,no,todo el año,sin dato,viscosa,menos de 50,exportación
+2023-09-11,mujer,pantalón,otra o sin dato,36,negro,2,1,no,no,no,invierno,sin dato,poliéster,100 o más,reventa
+2023-09-11,niños,buzo con capucha,otra o sin dato,92,azul,3,2,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-09-11,unisex,suéter,otra o sin dato,S,gris,2,1,leves,no,leves,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-11,mujer,pantalón,otra o sin dato,38,negro,3,3,no,no,leves,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-09-11,mujer,pantalón,otra o sin dato,40,beige,2,1,no,no,leves,todo el año,sin dato,lino,50 a 100,reventa
+2023-09-11,hombre,buzo con capucha,otra o sin dato,M,rojo,3,4,no,fuertes,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-09-12,niños,pantalón,otra o sin dato,92,azul,2,3,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-12,unisex,buzo con capucha,otra o sin dato,,negro,5,5,no,no,no,todo el año,con logo,algodón,100 o más,reventa
+2023-09-12,niños,campera,otra o sin dato,,azul,3,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-12,mujer,top,otra o sin dato,L,blanco,3,4,leves,no,no,todo el año,sin dato,lana,menos de 50,exportación
+2023-09-12,mujer,remera,Levi'S,XS,gris,3,3,no,no,no,verano,con logo,algodón,menos de 50,reventa
+2023-09-12,mujer,remera,otra o sin dato,XS,beige,3,5,no,fuertes,no,todo el año,otro,viscosa,menos de 50,exportación
+2023-09-12,mujer,remera,Only,M,negro,3,3,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-09-12,hombre,camisa,otra o sin dato,L,verde,3,4,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2023-09-12,niños,suéter,Cubus,92,blanco,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,otro
+2023-09-13,mujer,Robe,otra o sin dato,XL,rosa,4,5,no,no,leves,todo el año,floreado,poliéster,menos de 50,reventa
+2023-09-13,mujer,cárdigan,otra o sin dato,M,gris,2,5,leves,no,no,todo el año,otro,algodón,50 a 100,otro
+2023-09-13,niños,buzo con capucha,H&M,110,amarillo,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-09-13,mujer,pantalón,H&M,40,blanco,4,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-09-13,niños,vestido,H&M,122,azul,2,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-09-15,niños,remera,otra o sin dato,134,azul,2,5,no,no,leves,todo el año,otro,algodón,menos de 50,exportación
+2023-09-15,mujer,pantalón,Lager 157,XS,blanco,2,3,leves,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-15,mujer,blusa,otra o sin dato,38,negro,5,5,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2023-09-15,mujer,top,otra o sin dato,M,blanco,3,2,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-09-15,mujer,pollera,otra o sin dato,40,negro,3,3,no,no,leves,sin dato,floreado,poliéster,50 a 100,reventa
+2023-09-15,mujer,top,H&M,S,rojo,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-09-15,mujer,campera,otra o sin dato,38,blanco,3,5,leves,no,no,todo el año,sin dato,viscosa,50 a 100,exportación
+2023-09-15,mujer,top,otra o sin dato,,gris,3,2,no,no,leves,sin dato,sin dato,otro o sin dato,menos de 50,reventa
+2023-09-19,hombre,top,otra o sin dato,S,azul,2,2,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-19,mujer,short,otra o sin dato,,azul,4,5,no,no,no,verano,sin dato,algodón,100 o más,reventa
+2023-09-19,mujer,vestido,otra o sin dato,,blanco,2,2,no,no,no,todo el año,rayado,viscosa,menos de 50,exportación
+2023-09-19,mujer,pollera,otra o sin dato,,gris,5,5,no,no,no,sin dato,lunares,poliéster,50 a 100,reventa
+2023-09-19,mujer,pantalón,H&M,36,negro,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-19,mujer,suéter,otra o sin dato,,beige,5,5,no,no,no,todo el año,sin dato,nylon,50 a 100,reventa
+2023-09-20,mujer,pantalón,otra o sin dato,38,negro,4,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-09-20,mujer,pantalón,otra o sin dato,M,negro,3,4,no,no,fuertes,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-09-20,mujer,blazer,Cubus,38,negro,5,4,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-09-20,mujer,top,otra o sin dato,M,beige,5,4,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-09-20,mujer,vestido,otra o sin dato,M,gris,5,5,no,no,no,todo el año,otro,viscosa,50 a 100,reventa
+2023-09-20,niños,top,H&M,134,azul,5,1,leves,no,no,sin dato,otro,poliéster,menos de 50,reciclaje
+2023-09-20,mujer,pantalón,Zara,S,azul,4,5,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-09-20,mujer,calzas,otra o sin dato,,verde,3,4,no,no,no,todo el año,a cuadros,poliéster,menos de 50,reventa
+2023-09-20,mujer,top,Zara,S,turquesa,1,1,no,no,no,sin dato,sin dato,lana,menos de 50,exportación
+2023-09-20,mujer,vestido,otra o sin dato,M,azul,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-09-20,hombre,campera,otra o sin dato,M,negro,2,3,no,no,no,todo el año,otro,nylon,50 a 100,reventa
+2023-09-20,mujer,suéter,otra o sin dato,,azul,2,2,leves,no,no,todo el año,sin dato,acrílico,menos de 50,exportación
+2023-09-20,mujer,remera,otra o sin dato,XL,rosa,4,3,no,no,no,sin dato,otro,algodón,menos de 50,reventa
+2023-09-21,hombre,short,otra o sin dato,,marrón,2,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-09-21,mujer,chaleco,otra o sin dato,M,beige,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-09-21,mujer,suéter,otra o sin dato,,beige,3,2,leves,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-09-21,hombre,remera,otra o sin dato,,blanco,2,5,fuertes,no,no,sin dato,otro,algodón,menos de 50,exportación
+2023-09-21,mujer,remera,otra o sin dato,,azul,2,5,no,no,no,sin dato,otro,algodón,100 o más,reventa
+2023-09-21,mujer,pollera,otra o sin dato,XL,azul,5,5,no,no,no,sin dato,rayado,algodón,100 o más,reventa
+2023-09-22,mujer,Pajamas,otra o sin dato,38,rosa,3,3,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-09-22,mujer,vestido,H&M,140,negro,5,5,no,no,no,sin dato,animal print,viscosa,50 a 100,reventa
+2023-09-22,hombre,camisa,otra o sin dato,L,blanco,4,4,no,no,no,sin dato,otro,algodón,100 o más,reventa
+2023-09-22,mujer,pantalón,Lindex,36,gris,5,5,no,no,no,sin dato,rayado,nylon,50 a 100,reventa
+2023-09-22,niños,Winter jacket,Hamton Republic (Kappahl),152,azul,5,5,no,no,no,sin dato,sin dato,nylon,50 a 100,reventa
+2023-09-22,mujer,suéter,otra o sin dato,,rojo,1,5,no,fuertes,no,todo el año,otro,algodón,menos de 50,exportación
+2023-09-22,mujer,blazer,otra o sin dato,40,negro,5,5,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-09-25,hombre,top,otra o sin dato,XXXL,blanco,3,5,no,fuertes,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-09-25,mujer,pollera,H&M,XS,verde,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-09-25,mujer,pantalón,H&M,40,rosa,3,4,no,no,no,sin dato,animal print,algodón,50 a 100,reventa
+2023-09-25,mujer,camisa,Gina Tricot,XS,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-09-25,niños,top,Indiska,122,azul,2,3,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-09-25,mujer,blusa,otra o sin dato,38,negro,4,4,no,no,leves,sin dato,encaje,poliéster,50 a 100,reventa
+2023-09-25,mujer,top,otra o sin dato,36,negro,3,3,no,no,no,sin dato,rayado,acrílico,menos de 50,reventa
+2023-09-25,mujer,top,Gina Tricot,M,negro,4,4,no,no,leves,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-09-25,hombre,chaleco,otra o sin dato,,azul,3,4,no,no,leves,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-09-25,mujer,top,H&M,M,azul,3,4,no,leves,leves,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-09-25,mujer,blusa,otra o sin dato,M,rosa,4,4,no,no,no,sin dato,encaje,algodón,100 o más,reventa
+2023-09-26,mujer,camisa,H&M,42,azul,4,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-26,mujer,blusa,Indiska,L,blanco,3,3,leves,no,no,todo el año,bordado,viscosa,menos de 50,exportación
+2023-09-26,unisex,Rain trousers,otra o sin dato,L,negro,3,5,fuertes,no,no,otoño,con logo,poliéster,menos de 50,exportación
+2023-09-26,hombre,pantalón,otra o sin dato,,negro,3,2,no,no,no,todo el año,con logo,otro o sin dato,menos de 50,exportación
+2023-09-26,hombre,campera,otra o sin dato,38,gris,3,5,fuertes,no,leves,otoño,sin dato,algodón,menos de 50,exportación
+2023-09-26,niños,Rain trousers,otra o sin dato,,azul,3,3,no,fuertes,no,otoño,con logo,nylon,menos de 50,exportación
+2023-09-26,mujer,vestido,Kappahl,L,negro,3,4,no,no,no,sin dato,sin dato,viscosa,100 o más,reventa
+2023-09-26,mujer,vestido,otra o sin dato,,blanco,1,3,no,no,no,verano,rayado,algodón,menos de 50,exportación
+2023-09-26,mujer,remera,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-09-26,mujer,musculosa,otra o sin dato,38,blanco,3,5,fuertes,no,no,sin dato,sin dato,algodón,menos de 50,reciclaje
+2023-09-26,mujer,pollera,otra o sin dato,36,blanco,4,5,no,no,no,sin dato,encaje,poliéster,50 a 100,reventa
+2023-09-26,mujer,cárdigan,otra o sin dato,M,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-09-26,mujer,cárdigan,otra o sin dato,,rojo,5,5,no,no,no,todo el año,sin dato,lana,50 a 100,reventa
+2023-09-27,mujer,pantalón,otra o sin dato,36,negro,5,4,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-09-27,niños,top,otra o sin dato,74,blanco,3,3,leves,no,no,sin dato,otro,poliéster,menos de 50,exportación
+2023-09-27,hombre,camisa,otra o sin dato,S,azul,3,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-09-27,niños,buzo con capucha,otra o sin dato,122,azul,2,2,leves,no,no,sin dato,con logo,algodón,menos de 50,exportación
+2023-09-27,unisex,jean,Levi'S,,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-09-27,mujer,pantalón,otra o sin dato,38,beige,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-09-27,mujer,jean,otra o sin dato,,negro,3,3,leves,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-09-27,mujer,pantalón,otra o sin dato,M,blanco,3,5,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-09-27,mujer,vestido,otra o sin dato,L,rosa,2,5,no,leves,no,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2023-09-28,mujer,top,otra o sin dato,134,marrón,2,5,no,no,no,sin dato,sin dato,algodón,menos de 50,reciclaje
+2023-09-28,mujer,suéter,H&M,M,gris,4,2,no,no,no,sin dato,sin dato,poliéster,menos de 50,exportación
+2023-09-28,mujer,vestido,otra o sin dato,XS,azul,5,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-09-28,mujer,pollera,Zara,XS,gris,3,4,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-09-28,mujer,top,Kappahl,S,azul,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-28,mujer,pantalón,Gina Tricot,M,gris,2,2,no,no,no,sin dato,otro,viscosa,menos de 50,exportación
+2023-09-28,mujer,blusa,otra o sin dato,S,negro,4,4,no,no,no,sin dato,rayado,algodón,50 a 100,reventa
+2023-09-28,mujer,top,Lindex,S,rosa,4,4,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-09-28,niños,top,Kappahl,74,rosa,2,3,leves,no,no,sin dato,rayado,algodón,menos de 50,exportación
+2023-09-28,hombre,camisa,otra o sin dato,L,azul,3,4,no,no,leves,sin dato,geométrico,viscosa,100 o más,reventa
+2023-09-29,mujer,vestido,Lindex,L,beige,4,4,no,no,leves,sin dato,floreado,poliéster,100 o más,reventa
+2023-09-29,hombre,suéter,otra o sin dato,S,azul,2,5,no,no,no,sin dato,sin dato,viscosa,menos de 50,reciclaje
+2023-09-29,niños,buzo con capucha,otra o sin dato,,verde,3,4,no,no,no,sin dato,otro,acrílico,menos de 50,exportación
+2023-09-29,mujer,pantalón,otra o sin dato,44,negro,1,5,no,no,no,sin dato,sin dato,otro o sin dato,menos de 50,exportación
+2023-09-29,mujer,pollera,Only,40,violeta,4,4,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,exportación
+2023-09-29,niños,Pajamas,Kappahl,50,gris,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-29,niños,calzas,otra o sin dato,146,verde,3,5,no,no,no,todo el año,animal print,poliéster,menos de 50,reventa
+2023-09-29,mujer,top,Gina Tricot,L,beige,5,5,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-09-29,mujer,buzo con capucha,otra o sin dato,M,negro,1,1,no,no,no,sin dato,rayado,otro o sin dato,menos de 50,otro
+2023-09-29,mujer,vestido,Lindex,M,azul,3,4,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-09-29,mujer,blusa,otra o sin dato,44,rosa,2,3,fuertes,no,no,sin dato,encaje,poliéster,menos de 50,reciclaje
+2023-10-02,mujer,pantalón,otra o sin dato,42,negro,4,5,leves,no,no,sin dato,sin dato,viscosa,100 o más,otro
+2023-10-02,mujer,vestido,otra o sin dato,M,gris,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-10-02,mujer,blusa,Only,38,azul,5,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2023-10-02,mujer,top,otra o sin dato,XL,gris,2,3,no,no,no,sin dato,animal print,viscosa,menos de 50,exportación
+2023-10-02,unisex,suéter,otra o sin dato,S,rojo,3,5,no,no,leves,todo el año,otro,algodón,50 a 100,reventa
+2023-10-02,mujer,Tunic,H&M,M,beige,4,5,leves,no,leves,todo el año,animal print,viscosa,100 o más,reventa
+2023-10-02,mujer,jean,H&M,46,negro,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-10-03,mujer,vestido,Lindex,36,negro,5,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-10-03,mujer,top,otra o sin dato,L,beige,4,4,no,no,no,verano,otro,algodón,100 o más,reventa
+2023-10-03,mujer,top,otra o sin dato,,gris,3,4,no,no,no,verano,animal print,otro o sin dato,menos de 50,reventa
+2023-10-03,hombre,camisa,otra o sin dato,,verde,4,5,no,no,no,sin dato,a cuadros,algodón,100 o más,reventa
+2023-10-03,mujer,remera,otra o sin dato,L,rosa,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-10-04,mujer,pantalón,otra o sin dato,,azul,5,5,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-10-04,mujer,pantalón,Kappahl,M,verde,5,5,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-10-04,mujer,Pajamas,otra o sin dato,,marrón,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-10-05,mujer,blazer,otra o sin dato,38,sin dato,4,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-05,mujer,top,Isolde,S,verde,5,5,no,no,no,sin dato,sin dato,viscosa,menos de 50,reventa
+2023-10-05,hombre,remera,otra o sin dato,,blanco,2,5,no,no,no,sin dato,con logo,algodón,menos de 50,exportación
+2023-10-05,mujer,blazer,Gina Tricot,36,negro,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-10-05,hombre,buzo con capucha,otra o sin dato,M,blanco,5,5,no,no,no,sin dato,otro,algodón,50 a 100,reventa
+2023-10-09,mujer,blusa,Gina Tricot,M,negro,3,3,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,reventa
+2023-10-11,mujer,vestido,otra o sin dato,34,azul,4,4,no,no,no,verano,sin dato,algodón,100 o más,reventa
+2023-10-11,mujer,blazer,H&M,34,negro,5,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-10-11,hombre,suéter,otra o sin dato,L,rojo,4,2,leves,no,no,invierno,sin dato,algodón,100 o más,reventa
+2023-10-11,mujer,musculosa,otra o sin dato,M,rosa,3,3,no,no,no,verano,sin dato,otro o sin dato,100 o más,reventa
+2023-10-12,hombre,suéter,otra o sin dato,L,azul,2,5,leves,leves,no,sin dato,sin dato,seda,menos de 50,reciclaje
+2023-10-12,mujer,top,otra o sin dato,M,blanco,5,3,no,no,no,sin dato,sin dato,viscosa,menos de 50,reventa
+2023-10-12,hombre,remera,otra o sin dato,XL,azul,4,4,no,no,leves,todo el año,otro,otro o sin dato,menos de 50,reventa
+2023-10-12,mujer,vestido,Gina Tricot,S,beige,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-12,mujer,campera,otra o sin dato,40,negro,3,3,no,no,no,primavera,sin dato,otro o sin dato,100 o más,reventa
+2023-10-12,mujer,top,otra o sin dato,S,gris,5,4,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-10-12,mujer,remera,otra o sin dato,M,verde,2,5,no,leves,no,sin dato,sin dato,viscosa,menos de 50,reciclaje
+2023-10-12,mujer,Winter jacket,otra o sin dato,XL,negro,4,4,no,no,no,invierno,sin dato,poliéster,100 o más,reventa
+2023-10-12,mujer,blusa,otra o sin dato,,blanco,4,4,no,no,no,todo el año,rayado,poliéster,100 o más,reventa
+2023-10-12,mujer,top,otra o sin dato,S,rosa,5,4,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-10-13,niños,camisa,otra o sin dato,122,verde,2,3,no,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-10-13,mujer,blusa,otra o sin dato,,azul,4,4,no,no,no,todo el año,floreado,otro o sin dato,100 o más,reventa
+2023-10-13,mujer,short,otra o sin dato,,negro,2,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-10-13,mujer,blusa,otra o sin dato,S,blanco,4,4,no,no,fuertes,todo el año,floreado,algodón,menos de 50,reventa
+2023-10-16,mujer,campera,otra o sin dato,S,beige,4,2,no,no,no,otoño,sin dato,algodón,100 o más,reventa
+2023-10-16,hombre,camisa,otra o sin dato,,marrón,5,4,no,no,no,verano,geométrico,otro o sin dato,100 o más,reventa
+2023-10-17,niños,pantalón,Lindex,68,naranja,5,5,no,no,no,todo el año,animal print,algodón,50 a 100,reventa
+2023-10-17,hombre,remera,otra o sin dato,XL,negro,3,5,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-10-17,hombre,suéter,otra o sin dato,XL,rojo,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-10-17,mujer,vestido,otra o sin dato,L,negro,5,5,no,no,no,verano,floreado,poliéster,50 a 100,reventa
+2023-10-17,niños,pantalón,Lindex,74,verde,2,3,fuertes,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-10-17,mujer,pantalón,H&M,XS,azul,2,4,no,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-10-18,mujer,Training top,otra o sin dato,36,verde,5,5,leves,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-18,mujer,top,otra o sin dato,XS,marrón,4,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-10-18,hombre,remera,Zara,M,beige,5,5,no,no,no,todo el año,Transparent,poliéster,50 a 100,reventa
+2023-10-18,mujer,jean,otra o sin dato,38,marrón,3,4,leves,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-19,mujer,blusa,otra o sin dato,42,verde,5,5,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2023-10-19,mujer,remera,otra o sin dato,M,azul,4,4,no,no,leves,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-10-19,niños,buzo con capucha,otra o sin dato,98,azul,2,5,leves,no,no,sin dato,rayado,algodón,menos de 50,reciclaje
+2023-10-19,mujer,camisa,H&M,42,blanco,5,5,no,no,no,sin dato,otro,algodón,50 a 100,reventa
+2023-10-19,mujer,blusa,otra o sin dato,XS,rosa,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-19,mujer,suéter,Gina Tricot,L,beige,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-10-19,mujer,top,otra o sin dato,M,negro,5,5,no,no,no,sin dato,floreado,poliéster,50 a 100,reventa
+2023-10-19,mujer,top,H&M,XS,violeta,4,3,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-10-20,mujer,jean,Only,,gris,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-10-20,mujer,jean,otra o sin dato,,azul,3,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-20,mujer,pantalón,otra o sin dato,40,azul,3,4,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-20,unisex,pantalón,otra o sin dato,,negro,4,4,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-10-23,mujer,vestido,otra o sin dato,L,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-23,unisex,jean,H&M,,azul,4,4,no,leves,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-23,mujer,Night gown,otra o sin dato,,negro,4,4,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-10-24,niños,pantalón,Hamton Republic (Kappahl),152,beige,4,5,leves,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-24,hombre,suéter,otra o sin dato,XL,beige,4,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-24,mujer,buzo con capucha,Cubus,S,blanco,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-10-24,mujer,blusa,otra o sin dato,XL,negro,2,3,leves,no,leves,verano,lunares,poliéster,50 a 100,reventa
+2023-10-25,hombre,short,otra o sin dato,L,azul,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-10-25,mujer,remera,otra o sin dato,36,naranja,5,5,no,no,no,todo el año,rayado,poliéster,50 a 100,reventa
+2023-10-25,mujer,top,otra o sin dato,XL,rosa,3,3,leves,no,fuertes,todo el año,sin dato,algodón,menos de 50,reventa
+2023-10-26,mujer,vestido,H&M,38,negro,5,5,no,no,no,sin dato,encaje,algodón,100 o más,reventa
+2023-10-26,mujer,top,otra o sin dato,40,blanco,3,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-10-26,mujer,top,otra o sin dato,XS,blanco,5,5,no,no,no,verano,floreado,viscosa,100 o más,reventa
+2023-10-26,mujer,pollera,Isolde,XL,azul,3,4,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2023-10-26,hombre,remera,otra o sin dato,S,blanco,2,4,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-10-26,mujer,top,Lager 157,M,negro,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-10-26,mujer,pollera,otra o sin dato,46,blanco,3,5,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2023-10-26,mujer,suéter,otra o sin dato,L,verde,3,1,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-10-26,mujer,top,H&M,L,blanco,5,5,no,no,no,sin dato,encaje,poliéster,50 a 100,reventa
+2023-10-27,hombre,remera,otra o sin dato,L,amarillo,4,3,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-10-27,hombre,camisa,H&M,L,violeta,4,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-10-27,niños,top,otra o sin dato,80,blanco,3,3,no,no,no,todo el año,floreado,algodón,menos de 50,reventa
+2023-10-27,hombre,remera,otra o sin dato,XXL,gris,1,5,fuertes,no,no,todo el año,a cuadros,algodón,menos de 50,reciclaje
+2023-10-27,mujer,suéter,otra o sin dato,S,gris,3,3,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2023-10-27,mujer,musculosa,Lindex,XXS,negro,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-10-27,unisex,remera,otra o sin dato,M,azul,5,5,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2023-10-27,hombre,pantalón,otra o sin dato,S,beige,3,4,leves,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-10-27,hombre,pantalón,otra o sin dato,S,azul,3,4,no,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2023-10-27,mujer,suéter,otra o sin dato,,marrón,5,5,no,no,no,sin dato,sin dato,acrílico,50 a 100,reventa
+2023-10-30,hombre,short,otra o sin dato,42,rosa,4,4,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-10-31,unisex,musculosa,Lager 157,XL,negro,4,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-10-31,unisex,Denim jacket,otra o sin dato,L,azul,4,4,no,no,no,todo el año,otro,algodón,100 o más,reventa
+2023-10-31,mujer,pollera,otra o sin dato,S,marrón,2,5,no,no,no,verano,otro,algodón,menos de 50,reciclaje
+2023-10-31,mujer,vestido,otra o sin dato,,blanco,2,3,no,no,no,verano,encaje,poliéster,menos de 50,reventa
+2023-10-31,mujer,vestido,Gina Tricot,36,blanco,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-01,niños,buzo con capucha,otra o sin dato,68,rosa,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-11-01,mujer,chaleco,otra o sin dato,,beige,4,4,no,no,no,invierno,sin dato,otro o sin dato,100 o más,reventa
+2023-11-01,mujer,vestido,otra o sin dato,36,blanco,2,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-11-01,mujer,vestido,otra o sin dato,,blanco,3,5,fuertes,no,no,todo el año,encaje,poliéster,menos de 50,exportación
+2023-11-01,mujer,cárdigan,otra o sin dato,M,gris,3,3,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-11-01,mujer,chaleco,otra o sin dato,,rojo,3,4,no,no,no,invierno,sin dato,algodón,50 a 100,reventa
+2023-11-01,niños,top,otra o sin dato,86,blanco,2,2,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-11-01,hombre,short,otra o sin dato,XXL,azul,2,5,no,no,no,verano,sin dato,algodón,menos de 50,reciclaje
+2023-11-01,niños,jean,Lindex,92,rojo,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-01,mujer,top,Lindex,M,verde,4,5,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-11-02,mujer,top,H&M,,rosa,3,3,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-11-02,mujer,suéter,H&M,L,marrón,4,4,no,no,no,invierno,sin dato,poliéster,50 a 100,reventa
+2023-11-02,mujer,pollera,otra o sin dato,36,negro,4,5,leves,no,no,sin dato,otro,algodón,50 a 100,reventa
+2023-11-02,mujer,blusa,Kappahl,36,blanco,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-11-02,mujer,pantalón,otra o sin dato,38,beige,4,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-02,mujer,top,H&M,,gris,5,5,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-11-02,hombre,remera,H&M,M,verde,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-02,mujer,cárdigan,otra o sin dato,L,azul,1,5,no,no,no,sin dato,sin dato,lana,menos de 50,reciclaje
+2023-11-02,mujer,blusa,otra o sin dato,44,azul,4,4,no,no,no,todo el año,floreado,poliéster,menos de 50,reventa
+2023-11-02,mujer,Training top,otra o sin dato,M,negro,4,4,no,no,no,todo el año,con logo,poliéster,50 a 100,reventa
+2023-11-03,hombre,suéter,otra o sin dato,M,azul,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-03,mujer,suéter,otra o sin dato,,verde,3,4,no,no,leves,otoño,sin dato,algodón,50 a 100,reventa
+2023-11-03,mujer,musculosa,otra o sin dato,onesize,negro,4,5,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-11-06,mujer,short,otra o sin dato,,azul,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-11-06,mujer,suéter,otra o sin dato,,marrón,4,5,no,no,no,sin dato,lunares,otro o sin dato,50 a 100,reventa
+2023-11-07,unisex,remera,otra o sin dato,S,gris,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-07,mujer,jean,otra o sin dato,,azul,4,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-07,unisex,remera,otra o sin dato,M,negro,4,4,no,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2023-11-07,mujer,jean,Lindex,46,negro,5,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-07,mujer,musculosa,otra o sin dato,48,azul,3,4,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-07,mujer,vestido,otra o sin dato,,rosa,5,5,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2023-11-07,mujer,Winter jacket,otra o sin dato,,negro,4,5,leves,no,no,invierno,sin dato,poliéster,50 a 100,reventa
+2023-11-07,mujer,campera,otra o sin dato,38,negro,4,3,no,no,no,primavera,sin dato,otro o sin dato,100 o más,reventa
+2023-11-07,mujer,blazer,otra o sin dato,40,blanco,3,3,no,no,no,verano,sin dato,algodón,100 o más,reventa
+2023-11-07,unisex,jean,Levi'S,,gris,5,5,no,no,leves,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-07,mujer,blusa,otra o sin dato,40,gris,3,2,no,no,no,verano,sin dato,lino,100 o más,reventa
+2023-11-07,unisex,remera,otra o sin dato,M,gris,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-07,hombre,camisa,otra o sin dato,40,violeta,5,4,no,no,no,verano,a cuadros,otro o sin dato,100 o más,reventa
+2023-11-08,mujer,suéter,otra o sin dato,,blanco,3,5,fuertes,no,no,todo el año,rayado,acrílico,menos de 50,reventa
+2023-11-08,unisex,suéter,otra o sin dato,S,multicolor,5,5,no,no,no,invierno,otro,acrílico,100 o más,reventa
+2023-11-08,mujer,remera,Cubus,L,blanco,2,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-08,hombre,camisa,otra o sin dato,,blanco,4,4,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-11-08,hombre,campera,otra o sin dato,48,negro,4,4,no,no,no,todo el año,otro,poliéster,100 o más,reventa
+2023-11-08,mujer,vestido,otra o sin dato,,amarillo,4,5,no,no,leves,todo el año,a cuadros,poliéster,50 a 100,reventa
+2023-11-08,mujer,top,otra o sin dato,S,marrón,3,4,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-11-08,hombre,camisa,otra o sin dato,XL,verde,4,5,no,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-11-09,hombre,camisa,otra o sin dato,XL,azul,5,5,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-11-09,mujer,blusa,otra o sin dato,M,rosa,4,4,no,no,no,todo el año,otro,otro o sin dato,50 a 100,reventa
+2023-11-09,mujer,suéter,otra o sin dato,40,blanco,5,5,no,no,no,invierno,bordado,algodón,100 o más,reventa
+2023-11-09,mujer,blusa,otra o sin dato,M,rosa,3,4,leves,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-11-09,mujer,blusa,otra o sin dato,38,negro,4,4,no,no,no,todo el año,lunares,poliéster,50 a 100,reventa
+2023-11-09,mujer,pollera,otra o sin dato,XS,gris,3,2,leves,no,no,todo el año,sin dato,elastano,50 a 100,reventa
+2023-11-09,hombre,Training top,otra o sin dato,42,azul,4,5,no,no,no,sin dato,otro,poliéster,50 a 100,reventa
+2023-11-09,hombre,remera,otra o sin dato,L,blanco,5,5,no,no,no,sin dato,rayado,poliéster,50 a 100,reventa
+2023-11-09,niños,campera,otra o sin dato,140,azul,4,4,no,no,no,todo el año,a cuadros,poliéster,50 a 100,reventa
+2023-11-09,hombre,remera,otra o sin dato,,gris,1,5,fuertes,leves,no,todo el año,otro,algodón,menos de 50,exportación
+2023-11-10,hombre,camisa,otra o sin dato,,rojo,4,4,no,no,no,verano,a cuadros,algodón,50 a 100,reventa
+2023-11-10,hombre,camisa,otra o sin dato,,multicolor,5,5,no,no,no,sin dato,floreado,algodón,50 a 100,reventa
+2023-11-10,mujer,suéter,otra o sin dato,38,gris,3,3,no,no,no,todo el año,sin dato,lana,100 o más,reventa
+2023-11-10,hombre,remera,otra o sin dato,M,gris,3,4,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2023-11-10,hombre,blazer,otra o sin dato,XL,blanco,2,3,no,no,no,sin dato,rayado,algodón,menos de 50,reciclaje
+2023-11-10,mujer,pollera,otra o sin dato,34,negro,4,4,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-11-13,mujer,blazer,Isolde,40,negro,4,4,no,no,no,todo el año,otro,poliéster,100 o más,reventa
+2023-11-13,mujer,pollera,Kappahl,46,azul,4,4,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2023-11-13,mujer,Pajamas,otra o sin dato,,beige,2,5,no,no,no,todo el año,animal print,otro o sin dato,menos de 50,exportación
+2023-11-13,mujer,remera,otra o sin dato,,azul,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-13,mujer,blazer,H&M,36,negro,4,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-13,mujer,blazer,otra o sin dato,,sin dato,2,3,no,no,no,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2023-11-13,mujer,blazer,otra o sin dato,,negro,3,4,no,no,no,todo el año,sin dato,lana,100 o más,reventa
+2023-11-13,mujer,blazer,otra o sin dato,36,amarillo,3,4,no,no,leves,verano,sin dato,otro o sin dato,50 a 100,reventa
+2023-11-13,mujer,suéter,otra o sin dato,,beige,2,5,fuertes,no,no,sin dato,sin dato,poliéster,menos de 50,exportación
+2023-11-13,mujer,vestido,otra o sin dato,,negro,2,2,no,no,no,verano,floreado,viscosa,menos de 50,exportación
+2023-11-14,mujer,musculosa,Kappahl,XL,blanco,2,3,no,no,no,verano,sin dato,algodón,menos de 50,reventa
+2023-11-14,mujer,blazer,H&M,38,gris,5,5,no,no,no,todo el año,otro,otro o sin dato,50 a 100,reventa
+2023-11-14,mujer,buzo con capucha,otra o sin dato,S,gris,4,4,no,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2023-11-14,mujer,short,Lindex,S,negro,2,2,no,no,no,verano,animal print,viscosa,menos de 50,exportación
+2023-11-14,mujer,buzo con capucha,otra o sin dato,M,negro,1,1,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-11-14,mujer,jean,Kappahl,42,azul,2,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-14,mujer,short,otra o sin dato,S,rosa,3,3,no,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-11-14,mujer,vestido,otra o sin dato,,verde,2,5,leves,no,no,verano,bordado,otro o sin dato,menos de 50,exportación
+2023-11-15,mujer,musculosa,otra o sin dato,,blanco,3,5,fuertes,no,no,verano,sin dato,algodón,menos de 50,exportación
+2023-11-15,mujer,blusa,otra o sin dato,40,beige,5,5,no,no,no,sin dato,animal print,viscosa,50 a 100,reventa
+2023-11-15,mujer,pantalón,otra o sin dato,M,rosa,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-11-15,mujer,campera,otra o sin dato,40,rosa,5,5,no,no,no,verano,sin dato,poliéster,50 a 100,reventa
+2023-11-15,hombre,camisa,otra o sin dato,M,azul,3,2,no,no,no,verano,sin dato,algodón,100 o más,reventa
+2023-11-15,mujer,remera,Kappahl,40,beige,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-15,mujer,remera,otra o sin dato,XS,negro,5,5,leves,no,no,sin dato,sin dato,poliéster,menos de 50,reventa
+2023-11-15,mujer,pantalón,otra o sin dato,L,negro,3,5,no,no,no,todo el año,floreado,poliéster,menos de 50,exportación
+2023-11-15,mujer,vestido,otra o sin dato,,negro,3,5,no,fuertes,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2023-11-15,mujer,suéter,Only,XS,sin dato,5,5,no,no,no,sin dato,sin dato,nylon,50 a 100,reventa
+2023-11-15,mujer,suéter,otra o sin dato,M,marrón,3,3,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-15,unisex,remera,H&M,,violeta,3,4,no,no,no,sin dato,otro,otro o sin dato,menos de 50,reventa
+2023-11-15,hombre,camisa,otra o sin dato,L,amarillo,4,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-15,hombre,camisa,otra o sin dato,40,azul,4,4,no,no,no,verano,rayado,algodón,100 o más,reventa
+2023-11-16,mujer,pantalón,otra o sin dato,34,negro,2,2,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2023-11-16,mujer,short,otra o sin dato,40,beige,3,2,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-16,mujer,blazer,H&M,36,negro,4,2,no,no,no,todo el año,a cuadros,poliéster,50 a 100,reventa
+2023-11-16,mujer,pantalón,Only,M,negro,3,4,leves,no,no,todo el año,rayado,nylon,menos de 50,exportación
+2023-11-16,unisex,Outerwear,otra o sin dato,S,rojo,2,4,fuertes,no,leves,primavera,con logo,algodón,menos de 50,exportación
+2023-11-16,mujer,remera,otra o sin dato,L,negro,4,2,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-16,mujer,jean,Lindex,38,azul,3,2,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-17,mujer,top,Kappahl,M,negro,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-17,hombre,short,otra o sin dato,XXXL,verde,5,5,no,no,no,verano,sin dato,nylon,50 a 100,reventa
+2023-11-17,mujer,pantalón,otra o sin dato,L,negro,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-11-17,mujer,pantalón,Zara,36,beige,2,1,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-17,mujer,suéter,Lager 157,S,azul,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2023-11-17,mujer,vestido,otra o sin dato,S,gris,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-11-17,mujer,jean,otra o sin dato,,negro,5,5,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2023-11-17,hombre,Outerwear,otra o sin dato,S,rosa,3,5,no,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2023-11-20,mujer,pantalón,otra o sin dato,36,negro,3,2,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-11-20,mujer,vestido,otra o sin dato,46,negro,5,1,no,no,no,todo el año,otro,lino,100 o más,reventa
+2023-11-20,mujer,remera,otra o sin dato,,marrón,3,2,no,leves,no,todo el año,otro,algodón,50 a 100,exportación
+2023-11-20,mujer,pantalón,otra o sin dato,36,negro,3,2,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2023-11-20,mujer,remera,Esprit,XS,rosa,5,5,no,no,no,todo el año,floreado,algodón,50 a 100,reventa
+2023-11-20,mujer,top,otra o sin dato,,negro,3,5,no,no,no,todo el año,bordado,viscosa,50 a 100,reventa
+2023-11-20,mujer,top,Esprit,,violeta,4,2,no,no,no,todo el año,bordado,poliéster,50 a 100,reventa
+2023-11-20,mujer,blusa,otra o sin dato,40,blanco,4,2,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-20,niños,calzas,H&M,152,negro,3,5,no,fuertes,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-20,mujer,top,otra o sin dato,M,negro,4,2,no,no,no,todo el año,lunares,poliéster,50 a 100,reventa
+2023-11-20,mujer,Winter jacket,otra o sin dato,,negro,5,5,no,no,no,invierno,sin dato,poliéster,100 o más,reventa
+2023-11-20,mujer,blusa,otra o sin dato,M,marrón,5,1,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2023-11-20,unisex,remera,Lager 157,S,blanco,3,2,no,no,no,verano,sin dato,algodón,menos de 50,reventa
+2023-11-20,mujer,remera,Lindex,L,azul,3,5,fuertes,no,no,todo el año,geométrico,viscosa,menos de 50,exportación
+2023-11-20,niños,top,otra o sin dato,122,violeta,4,5,no,no,no,invierno,con logo,poliéster,50 a 100,reventa
+2023-11-21,hombre,remera,otra o sin dato,M,rojo,4,4,no,no,no,todo el año,con logo,poliéster,menos de 50,reciclaje
+2023-11-21,hombre,remera,otra o sin dato,M,azul,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-21,mujer,blusa,otra o sin dato,S,blanco,3,5,no,fuertes,no,todo el año,encaje,algodón,menos de 50,exportación
+2023-11-21,niños,remera,otra o sin dato,110,rosa,3,3,no,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2023-11-21,hombre,pantalón,otra o sin dato,50,marrón,5,5,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-11-21,niños,remera,otra o sin dato,140,rosa,3,5,no,no,no,todo el año,con logo,poliéster,menos de 50,reventa
+2023-11-21,niños,top,Levi'S,152,negro,2,2,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-11-21,unisex,remera,otra o sin dato,M,blanco,2,1,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-11-21,niños,campera,otra o sin dato,,verde,2,3,fuertes,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2023-11-21,hombre,top,otra o sin dato,S,negro,3,5,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2023-11-21,mujer,cárdigan,otra o sin dato,L,blanco,3,3,no,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-11-22,mujer,Tunic,otra o sin dato,,blanco,3,3,no,no,no,todo el año,bordado,algodón,menos de 50,exportación
+2023-11-22,mujer,Outerwear,otra o sin dato,S,sin dato,2,4,fuertes,no,no,verano,sin dato,nylon,menos de 50,exportación
+2023-11-22,mujer,musculosa,otra o sin dato,S,negro,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-22,mujer,vestido,otra o sin dato,XS,violeta,4,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-22,mujer,jean,otra o sin dato,40,negro,3,4,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-22,mujer,musculosa,Gina Tricot,S,rosa,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-22,unisex,jean,Levi'S,,azul,5,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-22,unisex,jean,Levi'S,,azul,3,4,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2023-11-23,niños,remera,H&M,104,amarillo,4,4,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-11-23,niños,calzas,H&M,128,negro,2,3,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-23,mujer,blusa,Zara,M,blanco,5,5,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2023-11-23,mujer,pantalón,otra o sin dato,38,negro,5,5,no,no,no,sin dato,sin dato,poliéster,100 o más,reventa
+2023-11-23,mujer,camisa,otra o sin dato,,blanco,5,5,no,no,no,sin dato,otro,algodón,100 o más,reventa
+2023-11-23,mujer,blusa,H&M,38,blanco,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-24,hombre,camisa,otra o sin dato,XL,beige,5,5,no,no,no,sin dato,a cuadros,algodón,50 a 100,reventa
+2023-11-24,mujer,Tunic,otra o sin dato,M,azul,5,5,no,no,no,sin dato,Metallic,poliéster,50 a 100,reventa
+2023-11-24,niños,Winter jacket,otra o sin dato,128,azul,1,5,fuertes,no,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-11-24,unisex,remera,otra o sin dato,M,multicolor,3,4,no,leves,no,todo el año,otro,algodón,menos de 50,exportación
+2023-11-24,mujer,vestido,otra o sin dato,38,violeta,5,5,no,no,no,sin dato,sin dato,seda,50 a 100,reventa
+2023-11-24,mujer,blusa,Kappahl,40,blanco,4,5,no,no,no,todo el año,lunares,poliéster,50 a 100,reventa
+2023-11-24,mujer,remera,H&M,M,rosa,3,2,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-11-27,mujer,cárdigan,otra o sin dato,42,gris,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-11-27,mujer,musculosa,otra o sin dato,XS,blanco,1,2,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-27,mujer,cárdigan,otra o sin dato,L,blanco,5,5,no,no,no,verano,geométrico,poliéster,50 a 100,reventa
+2023-11-28,niños,pantalón,otra o sin dato,56,rosa,5,5,no,no,no,todo el año,bordado,algodón,50 a 100,reventa
+2023-11-28,niños,top,otra o sin dato,68,azul,2,2,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-11-28,mujer,jean,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-28,hombre,camisa,otra o sin dato,L,negro,2,4,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-28,mujer,pantalón,otra o sin dato,38,marrón,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-11-29,mujer,top,otra o sin dato,,negro,3,3,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2023-11-30,mujer,campera,Lindex,36,gris,2,4,no,leves,no,sin dato,sin dato,algodón,menos de 50,exportación
+2023-11-30,mujer,blazer,otra o sin dato,36,violeta,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-30,mujer,top,otra o sin dato,XS,beige,4,4,leves,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-11-30,mujer,top,otra o sin dato,XS,negro,2,5,no,no,no,sin dato,sin dato,viscosa,menos de 50,reciclaje
+2023-11-30,mujer,vestido,otra o sin dato,36,negro,1,1,leves,leves,no,sin dato,sin dato,otro o sin dato,menos de 50,exportación
+2023-11-30,mujer,pantalón,otra o sin dato,36,azul,4,4,no,leves,no,sin dato,otro,algodón,menos de 50,reventa
+2023-11-30,mujer,pantalón,otra o sin dato,48,marrón,2,4,no,no,no,sin dato,sin dato,algodón,50 a 100,reventa
+2023-11-30,mujer,blusa,Kappahl,38,multicolor,5,5,no,no,no,sin dato,floreado,viscosa,50 a 100,reventa
+2023-11-30,mujer,pollera,otra o sin dato,M,negro,5,5,no,no,no,sin dato,a cuadros,poliéster,50 a 100,reventa
+2023-11-30,mujer,vestido,otra o sin dato,S,verde,5,5,no,no,no,sin dato,animal print,poliéster,50 a 100,reventa
+2023-11-30,mujer,Training top,otra o sin dato,XL,verde,5,5,no,no,no,sin dato,con logo,poliéster,100 o más,reventa
+2023-11-30,mujer,pantalón,Kappahl,S,marrón,4,4,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2023-11-30,mujer,top,otra o sin dato,40,blanco,3,3,no,no,no,sin dato,sin dato,viscosa,menos de 50,reventa
+2023-11-30,mujer,top,otra o sin dato,,blanco,5,5,leves,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-11-30,mujer,vestido,otra o sin dato,S,verde,3,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-11-30,mujer,top,Kappahl,L,azul,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-11-30,mujer,blusa,otra o sin dato,36,negro,5,5,no,no,no,sin dato,floreado,otro o sin dato,50 a 100,reventa
+2023-11-30,mujer,top,Lindex,S,negro,4,4,no,no,no,sin dato,sin dato,algodón,menos de 50,reventa
+2023-11-30,hombre,jean,Levi'S,,azul,1,2,no,fuertes,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-12-01,mujer,top,otra o sin dato,38,violeta,3,2,no,no,no,sin dato,encaje,algodón,menos de 50,exportación
+2023-12-01,mujer,suéter,otra o sin dato,98,rosa,3,5,no,no,no,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2023-12-01,mujer,camisa,H&M,M,blanco,2,5,leves,no,no,sin dato,rayado,algodón,menos de 50,reciclaje
+2023-12-01,mujer,remera,Lindex,XS,blanco,2,3,leves,no,no,todo el año,sin dato,otro o sin dato,menos de 50,reciclaje
+2023-12-01,mujer,buzo con capucha,Gina Tricot,XS,gris,2,1,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2023-12-01,niños,calzas,otra o sin dato,122,azul,2,1,leves,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2023-12-04,niños,pantalón,otra o sin dato,152,negro,3,3,no,no,no,todo el año,rayado,otro o sin dato,menos de 50,exportación
+2023-12-04,niños,top,otra o sin dato,50,rosa,5,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-12-04,mujer,musculosa,otra o sin dato,,naranja,5,4,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-12-04,mujer,top,otra o sin dato,,rosa,5,5,no,no,no,todo el año,bordado,poliéster,50 a 100,reventa
+2023-12-04,mujer,vestido,H&M,36,negro,4,5,no,no,no,verano,otro,poliéster,menos de 50,reventa
+2023-12-04,hombre,camisa,otra o sin dato,38,blanco,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-12-04,niños,buzo con capucha,otra o sin dato,122,azul,2,3,leves,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-12-05,mujer,pollera,otra o sin dato,36,negro,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2023-12-05,mujer,pantalón,otra o sin dato,S,negro,5,5,no,no,no,todo el año,a cuadros,otro o sin dato,50 a 100,reventa
+2023-12-05,mujer,pantalón,otra o sin dato,L,azul,2,2,leves,no,no,todo el año,brillos,algodón,menos de 50,exportación
+2023-12-05,mujer,top,otra o sin dato,XL,azul,4,4,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2023-12-05,mujer,pantalón,Kappahl,,negro,5,5,no,no,no,todo el año,sin dato,viscosa,50 a 100,reventa
+2023-12-05,mujer,suéter,Lindex,XL,naranja,5,5,no,no,no,todo el año,otro,acrílico,50 a 100,reventa
+2023-12-05,mujer,musculosa,otra o sin dato,,negro,4,5,no,no,no,todo el año,encaje,algodón,menos de 50,reventa
+2023-12-05,mujer,top,Lager 157,XL,beige,4,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2023-12-05,mujer,remera,otra o sin dato,,blanco,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2023-12-05,mujer,suéter,otra o sin dato,,beige,3,3,no,no,no,todo el año,sin dato,acrílico,menos de 50,exportación
+2023-12-05,mujer,campera,otra o sin dato,36,marrón,3,3,leves,no,no,todo el año,otro,algodón,menos de 50,reventa
+2023-12-06,mujer,top,otra o sin dato,M,rosa,4,5,no,no,no,todo el año,animal print,viscosa,50 a 100,reventa
+2023-12-06,mujer,suéter,otra o sin dato,S,negro,3,3,no,no,no,todo el año,sin dato,acrílico,menos de 50,exportación
+2023-12-06,mujer,vestido,otra o sin dato,S,negro,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-12-06,mujer,top,otra o sin dato,M,negro,5,5,no,no,no,todo el año,animal print,viscosa,50 a 100,reventa
+2023-12-06,hombre,blazer,H&M,50,beige,3,5,leves,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2023-12-18,mujer,musculosa,otra o sin dato,XL,blanco,3,5,fuertes,fuertes,no,todo el año,rayado,viscosa,menos de 50,exportación
+2023-12-21,niños,chaleco,otra o sin dato,,negro,4,4,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2023-12-21,niños,jean,otra o sin dato,140,gris,1,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-12-21,niños,remera,otra o sin dato,134,gris,2,1,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-12-22,niños,top,H&M,74,beige,5,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2023-12-22,niños,top,Lindex,80,blanco,4,5,no,no,no,todo el año,animal print,algodón,menos de 50,reventa
+2023-12-22,niños,short,otra o sin dato,140,verde,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2023-12-22,niños,suéter,otra o sin dato,74,verde,3,4,no,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2023-12-22,niños,top,H&M,110,rosa,4,5,leves,no,no,todo el año,animal print,algodón,50 a 100,reventa
+2023-12-27,niños,remera,otra o sin dato,86,negro,3,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2023-12-27,mujer,top,otra o sin dato,S,azul,3,3,no,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2023-12-27,unisex,jean,otra o sin dato,36,negro,1,1,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2023-12-27,unisex,campera,otra o sin dato,,azul,3,2,leves,no,no,invierno,con logo,nylon,menos de 50,exportación
+2023-12-27,niños,cárdigan,H&M,98,azul,2,1,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2023-12-28,hombre,Outerwear,otra o sin dato,L,azul,3,3,leves,no,no,todo el año,geométrico,algodón,menos de 50,exportación
+2023-12-28,hombre,pantalón,otra o sin dato,,negro,5,5,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2023-12-29,niños,pantalón,H&M,56,blanco,5,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2024-01-02,mujer,vestido,otra o sin dato,40,negro,3,5,fuertes,no,no,todo el año,animal print,poliéster,menos de 50,exportación
+2024-01-02,niños,pantalón,H&M,56,blanco,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-01-03,mujer,musculosa,otra o sin dato,XXL,marrón,5,5,no,no,no,todo el año,geométrico,algodón,50 a 100,reventa
+2024-01-04,hombre,remera,otra o sin dato,L,azul,2,5,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-01-04,mujer,vestido,otra o sin dato,40,verde,5,5,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2024-01-04,hombre,jean,H&M,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-01-05,niños,pantalón,otra o sin dato,146,violeta,4,5,leves,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-01-08,mujer,campera,otra o sin dato,S,azul,2,5,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-01-08,mujer,top,otra o sin dato,36,blanco,3,5,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-01-08,mujer,vestido,otra o sin dato,S,azul,4,4,no,no,no,todo el año,rayado,otro o sin dato,menos de 50,reventa
+2024-01-08,niños,vestido,Hamton Republic (Kappahl),122,rosa,3,4,leves,no,no,todo el año,bordado,algodón,menos de 50,exportación
+2024-01-08,mujer,top,otra o sin dato,S,rojo,4,5,no,no,no,todo el año,Transparent,poliéster,menos de 50,reventa
+2024-01-09,niños,suéter,Kappahl,170,gris,2,2,no,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2024-01-09,niños,buzo con capucha,Lindex,146,naranja,1,2,fuertes,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-01-11,mujer,jean,otra o sin dato,50,negro,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-01-12,mujer,blusa,otra o sin dato,44,rojo,4,5,no,leves,no,todo el año,floreado,algodón,50 a 100,exportación
+2024-01-15,mujer,remera,otra o sin dato,L,negro,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-01-16,niños,pantalón,otra o sin dato,,blanco,5,5,no,no,no,todo el año,animal print,otro o sin dato,50 a 100,reventa
+2024-01-17,mujer,buzo con capucha,otra o sin dato,S,beige,3,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-01-18,mujer,musculosa,otra o sin dato,,gris,4,3,no,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-01-18,mujer,suéter,otra o sin dato,,rojo,3,5,no,leves,no,todo el año,rayado,acrílico,50 a 100,reventa
+2024-01-18,hombre,camisa,otra o sin dato,XXL,azul,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-01-18,hombre,short,otra o sin dato,,beige,5,5,no,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2024-01-19,mujer,campera,otra o sin dato,44,violeta,3,5,fuertes,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2024-01-19,mujer,vestido,otra o sin dato,S,negro,5,5,no,no,no,todo el año,otro,otro o sin dato,50 a 100,reventa
+2024-01-22,mujer,cárdigan,otra o sin dato,L,rosa,4,3,leves,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-01-22,mujer,suéter,otra o sin dato,38,rosa,2,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-01-22,mujer,vestido,otra o sin dato,XS,beige,3,5,no,leves,no,todo el año,brillos,poliéster,menos de 50,exportación
+2024-01-22,mujer,top,otra o sin dato,36,negro,4,5,no,no,no,todo el año,con logo,poliéster,menos de 50,reventa
+2024-01-23,niños,short,Zara,128,amarillo,5,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-01-24,hombre,jean,otra o sin dato,,negro,5,5,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2024-01-24,mujer,remera,Gina Tricot,36,verde,4,5,leves,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-01-24,mujer,vestido,otra o sin dato,S,turquesa,3,5,fuertes,no,no,verano,brillos,poliéster,menos de 50,reciclaje
+2024-01-25,mujer,pantalón,H&M,42,blanco,3,3,no,no,no,todo el año,geométrico,poliéster,menos de 50,exportación
+2024-01-25,hombre,top,otra o sin dato,M,azul,4,4,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-01-25,hombre,remera,otra o sin dato,,negro,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2024-01-26,hombre,camisa,otra o sin dato,44,azul,3,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-01-26,mujer,vestido,otra o sin dato,L,blanco,5,5,no,no,no,todo el año,animal print,viscosa,50 a 100,reventa
+2024-01-29,mujer,jean,H&M,,azul,3,5,leves,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-01-29,mujer,remera,otra o sin dato,,verde,5,5,no,no,no,sin dato,bordado,otro o sin dato,50 a 100,reventa
+2024-01-29,niños,top,otra o sin dato,122,negro,3,3,no,no,no,todo el año,otro,poliéster,menos de 50,reciclaje
+2024-01-29,mujer,remera,otra o sin dato,M,negro,4,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-01-30,niños,pantalón,H&M,140,negro,3,4,leves,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-01-30,hombre,pantalón,otra o sin dato,M,negro,3,4,fuertes,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-01-31,hombre,short,Lager 157,L,azul,5,5,no,no,no,verano,sin dato,algodón,50 a 100,reventa
+2024-01-31,mujer,musculosa,H&M,L,negro,3,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-01-31,niños,remera,H&M,86,beige,5,5,no,no,no,todo el año,animal print,algodón,50 a 100,reventa
+2024-01-31,niños,calzas,otra o sin dato,86,blanco,3,5,no,fuertes,no,todo el año,rayado,algodón,menos de 50,exportación
+2024-02-01,mujer,cárdigan,Only,S,violeta,5,5,no,no,no,sin dato,sin dato,viscosa,50 a 100,reventa
+2024-02-01,mujer,calzas,otra o sin dato,L,verde,5,5,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2024-02-01,mujer,musculosa,otra o sin dato,L,negro,5,5,no,no,no,todo el año,floreado,otro o sin dato,50 a 100,reventa
+2024-02-01,mujer,blusa,otra o sin dato,42,verde,5,5,no,no,no,sin dato,floreado,viscosa,50 a 100,reventa
+2024-02-01,mujer,suéter,otra o sin dato,XS,negro,2,2,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-02-01,mujer,camisa,H&M,44,azul,5,5,no,no,no,todo el año,lunares,algodón,50 a 100,reventa
+2024-02-01,mujer,remera,otra o sin dato,40,rosa,5,5,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-02-02,niños,suéter,H&M,110,azul,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-02,mujer,vestido,otra o sin dato,,blanco,2,3,leves,leves,no,todo el año,bordado,algodón,menos de 50,exportación
+2024-02-02,mujer,pantalón,otra o sin dato,S,beige,2,3,leves,no,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2024-02-02,niños,vestido,H&M,122,sin dato,5,5,no,no,no,sin dato,otro,algodón,50 a 100,reventa
+2024-02-02,mujer,camisa,H&M,34,azul,2,3,fuertes,no,no,todo el año,rayado,poliéster,menos de 50,exportación
+2024-02-02,mujer,pantalón,otra o sin dato,34,beige,2,2,no,no,no,todo el año,sin dato,viscosa,menos de 50,exportación
+2024-02-05,mujer,campera,otra o sin dato,L,negro,3,5,fuertes,no,no,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2024-02-05,mujer,camisa,otra o sin dato,M,azul,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-05,mujer,top,otra o sin dato,XL,blanco,3,5,no,no,no,sin dato,sin dato,viscosa,100 o más,reventa
+2024-02-05,mujer,blusa,otra o sin dato,XL,verde,3,4,no,no,no,todo el año,floreado,poliéster,menos de 50,reventa
+2024-02-05,mujer,Outerwear,Lindex,92,azul,2,4,leves,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-02-05,mujer,pollera,otra o sin dato,38,verde,3,3,leves,no,no,sin dato,floreado,viscosa,menos de 50,reventa
+2024-02-05,mujer,musculosa,H&M,,blanco,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-05,mujer,suéter,otra o sin dato,,rojo,3,2,no,no,no,todo el año,rayado,algodón,menos de 50,reciclaje
+2024-02-05,mujer,pantalón,otra o sin dato,104,rosa,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2024-02-06,mujer,camisa,otra o sin dato,S,rojo,3,3,no,no,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2024-02-06,mujer,suéter,otra o sin dato,L,azul,3,5,no,no,no,sin dato,otro,algodón,100 o más,reventa
+2024-02-06,mujer,camisa,Hamton Republic (Kappahl),36,blanco,2,4,no,fuertes,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-06,mujer,top,otra o sin dato,XS,gris,3,3,leves,no,no,todo el año,floreado,algodón,menos de 50,exportación
+2024-02-07,mujer,cárdigan,otra o sin dato,,negro,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-07,niños,camisa,Lindex,128,azul,1,1,fuertes,no,no,verano,floreado,algodón,menos de 50,reciclaje
+2024-02-07,mujer,top,otra o sin dato,XS,negro,3,3,no,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-02-07,mujer,remera,H&M,S,negro,4,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-07,mujer,top,otra o sin dato,S,beige,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2024-02-07,niños,camisa,Indiska,134,rosa,1,1,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2024-02-07,niños,vestido,otra o sin dato,,naranja,1,4,no,leves,no,verano,otro,viscosa,50 a 100,reventa
+2024-02-08,unisex,remera,otra o sin dato,M,naranja,3,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-02-08,mujer,campera,Levi'S,M,azul,5,5,no,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2024-02-08,mujer,pollera,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,otro o sin dato,50 a 100,reventa
+2024-02-08,mujer,jean,otra o sin dato,,azul,3,5,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-08,unisex,calzas,otra o sin dato,L,azul,1,1,no,fuertes,no,todo el año,sin dato,poliéster,menos de 50,reciclaje
+2024-02-08,mujer,calzas,Isolde,42,negro,3,3,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-02-08,mujer,suéter,otra o sin dato,M,blanco,5,5,no,no,no,todo el año,geométrico,algodón,50 a 100,reventa
+2024-02-08,mujer,top,otra o sin dato,M,verde,4,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-02-08,mujer,pantalón,otra o sin dato,M,beige,1,5,leves,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-08,hombre,camisa,otra o sin dato,42,blanco,2,2,no,no,no,todo el año,a cuadros,algodón,menos de 50,exportación
+2024-02-08,mujer,top,otra o sin dato,M,marrón,5,5,no,no,no,todo el año,rayado,algodón,100 o más,reventa
+2024-02-08,niños,musculosa,otra o sin dato,,rosa,5,5,no,no,no,todo el año,geométrico,algodón,menos de 50,reventa
+2024-02-08,mujer,jean,H&M,36,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-08,mujer,remera,otra o sin dato,M,rojo,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-09,mujer,top,otra o sin dato,M,beige,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-09,hombre,suéter,otra o sin dato,S,blanco,3,3,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2024-02-09,mujer,pantalón,otra o sin dato,44,blanco,1,5,fuertes,no,no,todo el año,rayado,poliéster,menos de 50,exportación
+2024-02-09,mujer,top,otra o sin dato,M,verde,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-09,unisex,pantalón,otra o sin dato,,gris,5,5,no,no,no,sin dato,sin dato,otro o sin dato,50 a 100,reventa
+2024-02-09,mujer,vestido,otra o sin dato,S,violeta,1,1,no,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-02-09,niños,suéter,Lindex,146,rosa,3,3,no,leves,no,todo el año,otro,algodón,menos de 50,reventa
+2024-02-09,mujer,pantalón,otra o sin dato,M,gris,3,2,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-02-09,mujer,short,Lager 157,S,negro,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-02-09,unisex,buzo con capucha,otra o sin dato,S,gris,3,3,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-02-12,mujer,blusa,Esprit,36,blanco,5,5,no,no,no,todo el año,lunares,viscosa,100 o más,reventa
+2024-02-12,hombre,jean,otra o sin dato,,azul,3,5,no,no,no,sin dato,sin dato,algodón,50 a 100,otro
+2024-02-12,mujer,jean,otra o sin dato,,azul,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-12,mujer,blusa,otra o sin dato,36,negro,5,5,no,no,no,todo el año,lunares,viscosa,50 a 100,reventa
+2024-02-12,niños,calzas,otra o sin dato,134,azul,4,5,leves,no,no,todo el año,con logo,poliéster,50 a 100,reventa
+2024-02-13,niños,remera,Lindex,146,blanco,2,5,fuertes,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2024-02-13,mujer,pollera,otra o sin dato,42,azul,5,5,no,no,no,todo el año,otro,algodón,100 o más,reventa
+2024-02-13,mujer,pollera,otra o sin dato,L,negro,4,5,leves,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-14,mujer,vestido,otra o sin dato,S,rojo,3,3,no,no,no,todo el año,floreado,otro o sin dato,menos de 50,exportación
+2024-02-14,mujer,remera,H&M,36,marrón,5,5,no,no,no,todo el año,animal print,otro o sin dato,50 a 100,reventa
+2024-02-14,hombre,blazer,otra o sin dato,,verde,4,5,no,leves,no,todo el año,rayado,lana,menos de 50,exportación
+2024-02-14,niños,short,otra o sin dato,,gris,2,2,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2024-02-14,mujer,vestido,otra o sin dato,38,rojo,4,5,no,no,no,todo el año,lunares,poliéster,menos de 50,reventa
+2024-02-14,hombre,jean,otra o sin dato,,blanco,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-14,mujer,vestido,otra o sin dato,,rojo,4,4,no,no,no,todo el año,encaje,poliéster,menos de 50,exportación
+2024-02-14,mujer,jean,Cubus,,azul,3,5,no,leves,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-14,mujer,vestido,Mywear (Ica),XL,azul,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-14,mujer,jean,otra o sin dato,,azul,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-14,mujer,blazer,Esprit,38,negro,4,4,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2024-02-14,mujer,pantalón,Kappahl,S,negro,5,5,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2024-02-14,mujer,jean,H&M,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-14,mujer,jean,otra o sin dato,,azul,3,5,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-15,mujer,top,otra o sin dato,M,azul,2,5,no,no,no,todo el año,brillos,algodón,menos de 50,exportación
+2024-02-15,mujer,cárdigan,otra o sin dato,,negro,3,4,no,leves,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2024-02-15,mujer,cárdigan,otra o sin dato,,beige,5,5,no,no,no,todo el año,otro,lana,100 o más,reventa
+2024-02-15,mujer,suéter,otra o sin dato,,azul,3,3,no,no,no,todo el año,rayado,algodón,menos de 50,exportación
+2024-02-15,mujer,remera,Lindex,S,negro,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-02-15,niños,vestido,otra o sin dato,122,rosa,5,5,no,no,no,sin dato,floreado,algodón,50 a 100,reventa
+2024-02-15,niños,campera,otra o sin dato,80,azul,3,5,leves,no,no,todo el año,bordado,poliéster,menos de 50,exportación
+2024-02-15,mujer,remera,otra o sin dato,38,negro,5,5,no,no,no,todo el año,rayado,viscosa,50 a 100,reventa
+2024-02-15,mujer,vestido,H&M,M,violeta,5,5,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-02-15,mujer,remera,H&M,M,rosa,2,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-02-15,mujer,remera,Gina Tricot,S,blanco,3,5,fuertes,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-02-16,mujer,pantalón,otra o sin dato,S,negro,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-16,niños,pollera,H&M,98,rosa,3,2,no,no,no,primavera,floreado,poliéster,menos de 50,reciclaje
+2024-02-16,mujer,blazer,Kappahl,40,blanco,3,5,no,no,no,sin dato,sin dato,algodón,menos de 50,reciclaje
+2024-02-16,mujer,short,otra o sin dato,,negro,5,5,no,no,no,sin dato,sin dato,poliéster,50 a 100,reventa
+2024-02-16,unisex,camisa,otra o sin dato,54,azul,3,4,fuertes,no,no,sin dato,sin dato,algodón,menos de 50,otro
+2024-02-16,mujer,blusa,Only,36,negro,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-02-16,mujer,cárdigan,otra o sin dato,M,rosa,2,1,leves,no,leves,sin dato,sin dato,viscosa,menos de 50,exportación
+2024-02-19,mujer,blazer,otra o sin dato,38,verde,5,5,no,no,no,primavera,sin dato,algodón,50 a 100,reventa
+2024-02-19,hombre,remera,otra o sin dato,M,azul,3,3,leves,no,no,todo el año,rayado,algodón,menos de 50,reciclaje
+2024-02-19,mujer,vestido,H&M,36,azul,4,4,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2024-02-19,mujer,vestido,otra o sin dato,,negro,4,4,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-02-19,niños,short,otra o sin dato,,azul,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-19,mujer,campera,H&M,M,beige,1,5,fuertes,no,no,primavera,sin dato,algodón,menos de 50,exportación
+2024-02-19,mujer,short,otra o sin dato,,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-20,mujer,camisa,otra o sin dato,M,azul,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-20,mujer,cárdigan,Mywear (Ica),XL,rojo,2,2,no,no,no,todo el año,sin dato,acrílico,menos de 50,exportación
+2024-02-20,niños,jean,Lindex,134,azul,3,5,leves,leves,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-02-20,niños,suéter,H&M,122,gris,4,5,no,leves,no,todo el año,otro,algodón,menos de 50,reventa
+2024-02-20,hombre,chaleco,otra o sin dato,M,negro,3,3,leves,no,no,todo el año,con logo,poliéster,menos de 50,reciclaje
+2024-02-20,mujer,remera,otra o sin dato,M,negro,3,4,leves,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2024-02-20,mujer,remera,Mywear (Ica),XL,rojo,2,2,no,no,no,todo el año,floreado,acrílico,menos de 50,exportación
+2024-02-20,niños,vestido,otra o sin dato,110,violeta,5,5,no,no,no,todo el año,lunares,algodón,50 a 100,reventa
+2024-02-20,mujer,Outerwear,otra o sin dato,42,negro,3,3,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-02-21,mujer,suéter,Hamton Republic (Kappahl),L,blanco,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-02-21,hombre,pantalón,otra o sin dato,XL,azul,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-02-21,mujer,top,Kappahl,44,blanco,3,5,leves,no,no,verano,sin dato,algodón,menos de 50,exportación
+2024-02-21,mujer,pantalón,otra o sin dato,42,negro,4,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-21,mujer,pollera,Lindex,,marrón,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-02-21,mujer,pantalón,otra o sin dato,M,negro,4,5,no,no,no,todo el año,otro,nylon,menos de 50,exportación
+2024-02-21,mujer,short,Mywear (Ica),46,blanco,1,5,fuertes,no,no,verano,sin dato,algodón,menos de 50,reciclaje
+2024-02-21,hombre,camisa,otra o sin dato,XL,blanco,5,5,no,no,no,todo el año,a cuadros,otro o sin dato,50 a 100,reventa
+2024-02-22,mujer,remera,otra o sin dato,L,blanco,3,3,no,no,no,todo el año,floreado,algodón,50 a 100,reventa
+2024-02-22,mujer,musculosa,otra o sin dato,158,blanco,4,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-22,niños,remera,otra o sin dato,,turquesa,2,2,no,no,no,todo el año,otro,viscosa,menos de 50,exportación
+2024-02-22,mujer,vestido,Isolde,M,rosa,3,4,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-02-26,mujer,pantalón,Zara,XXL,verde,4,5,no,leves,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2024-02-26,niños,remera,Levi'S,152,negro,3,4,no,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2024-02-26,mujer,vestido,otra o sin dato,,negro,3,5,no,no,no,todo el año,sin dato,poliéster,100 o más,reventa
+2024-02-26,hombre,pantalón,H&M,38,beige,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2024-02-26,mujer,jean,Cubus,,azul,5,5,no,no,no,sin dato,sin dato,algodón,100 o más,reventa
+2024-02-27,niños,Rain trousers,otra o sin dato,,negro,4,5,leves,leves,no,todo el año,con logo,poliéster,menos de 50,reventa
+2024-02-28,mujer,blusa,Esprit,36,azul,5,5,no,no,no,todo el año,geométrico,algodón,50 a 100,reventa
+2024-02-28,mujer,vestido,otra o sin dato,L,verde,5,5,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2024-02-28,mujer,blusa,Kappahl,M,beige,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-28,hombre,suéter,otra o sin dato,L,negro,3,4,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2024-02-28,niños,camisa,H&M,134,amarillo,3,3,no,no,no,todo el año,a cuadros,algodón,menos de 50,reventa
+2024-02-29,mujer,remera,otra o sin dato,,negro,3,3,no,no,no,todo el año,con logo,algodón,menos de 50,reventa
+2024-02-29,niños,top,H&M,68,marrón,1,1,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-02-29,mujer,vestido,otra o sin dato,,negro,3,3,no,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2024-02-29,mujer,jean,Zara,36,gris,3,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-02-29,unisex,suéter,otra o sin dato,L,gris,3,4,no,no,no,todo el año,sin dato,lana,50 a 100,reventa
+2024-02-29,niños,remera,otra o sin dato,98,turquesa,2,3,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-03-01,mujer,calzas,otra o sin dato,M,gris,3,3,no,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2024-03-06,mujer,Training top,otra o sin dato,S,verde,3,3,leves,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2024-03-13,niños,jean,otra o sin dato,140,azul,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-03-18,mujer,vestido,otra o sin dato,,negro,5,5,no,no,no,todo el año,rayado,algodón,50 a 100,reventa
+2024-03-28,niños,short,H&M,98,azul,3,4,no,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2024-04-02,hombre,cárdigan,otra o sin dato,,blanco,3,3,no,no,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-04-03,niños,remera,otra o sin dato,128,amarillo,2,4,fuertes,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-04-03,mujer,buzo con capucha,otra o sin dato,38,azul,3,3,leves,leves,no,todo el año,otro,algodón,menos de 50,exportación
+2024-04-03,niños,remera,H&M,122,rosa,4,5,leves,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2024-04-03,mujer,pantalón,Lindex,42,beige,5,5,no,no,no,todo el año,otro,poliéster,50 a 100,reventa
+2024-04-04,niños,suéter,Kappahl,110,negro,4,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-04-05,mujer,short,otra o sin dato,,gris,4,4,no,no,no,todo el año,lunares,poliéster,menos de 50,reventa
+2024-04-05,hombre,jean,Levi'S,,azul,4,5,leves,no,no,todo el año,sin dato,algodón,100 o más,reventa
+2024-04-05,hombre,remera,otra o sin dato,L,azul,1,5,fuertes,leves,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-04-05,hombre,remera,otra o sin dato,L,blanco,3,5,leves,no,no,todo el año,bordado,algodón,menos de 50,reciclaje
+2024-04-05,hombre,pantalón,otra o sin dato,,azul,4,4,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-04-05,niños,remera,H&M,146,verde,4,5,no,no,fuertes,todo el año,otro,algodón,menos de 50,exportación
+2024-04-05,mujer,vestido,otra o sin dato,M,verde,5,5,no,no,no,todo el año,floreado,poliéster,100 o más,reventa
+2024-04-05,hombre,suéter,otra o sin dato,L,gris,5,5,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-04-05,hombre,remera,otra o sin dato,M,gris,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2024-04-10,mujer,vestido,otra o sin dato,XL,negro,3,4,no,no,no,todo el año,floreado,viscosa,100 o más,reventa
+2024-04-10,mujer,jean,H&M,38,negro,5,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
+2024-04-10,mujer,vestido,otra o sin dato,,naranja,3,3,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-04-10,mujer,Robe,otra o sin dato,M,negro,5,5,no,no,no,todo el año,animal print,poliéster,50 a 100,reventa
+2024-04-10,hombre,short,otra o sin dato,50,beige,3,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-04-10,mujer,remera,otra o sin dato,L,blanco,4,5,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2024-04-10,mujer,musculosa,H&M,S,negro,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-04-11,mujer,top,otra o sin dato,S,marrón,5,5,no,no,no,todo el año,rayado,algodón,menos de 50,reventa
+2024-04-11,mujer,musculosa,otra o sin dato,38,negro,3,4,no,no,no,todo el año,lunares,poliéster,menos de 50,reventa
+2024-04-18,mujer,suéter,otra o sin dato,L,rosa,3,3,fuertes,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-04-18,mujer,pollera,otra o sin dato,,rojo,3,4,leves,leves,no,todo el año,a cuadros,poliéster,menos de 50,exportación
+2024-04-18,mujer,short,otra o sin dato,,negro,2,2,no,no,no,todo el año,sin dato,nylon,menos de 50,exportación
+2024-04-22,hombre,pantalón,Hamton Republic (Kappahl),,beige,4,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-04-23,mujer,top,otra o sin dato,38,violeta,3,3,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-04-25,niños,top,otra o sin dato,80,azul,2,2,no,no,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-04-25,mujer,vestido,otra o sin dato,,rojo,3,4,no,no,no,todo el año,sin dato,poliéster,50 a 100,reventa
+2024-04-25,mujer,suéter,otra o sin dato,M,rosa,3,2,no,no,no,todo el año,rayado,poliéster,menos de 50,exportación
+2024-04-25,mujer,suéter,Kappahl,S,azul,3,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-04-25,mujer,Outerwear,otra o sin dato,46,negro,2,5,no,leves,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-04-25,mujer,vestido,otra o sin dato,44,azul,2,2,no,no,no,todo el año,sin dato,otro o sin dato,menos de 50,exportación
+2024-04-26,mujer,top,otra o sin dato,,azul,5,5,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-04-26,mujer,Tunic,otra o sin dato,,negro,5,5,no,no,no,todo el año,otro,otro o sin dato,50 a 100,reventa
+2024-04-26,mujer,musculosa,otra o sin dato,,rojo,3,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-04-26,mujer,jean,Lindex,42,azul,2,5,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-05-03,niños,pantalón,H&M,68,marrón,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-05-03,mujer,suéter,otra o sin dato,XXL,rojo,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-03,niños,camisa,otra o sin dato,L,beige,3,2,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-03,niños,pantalón,otra o sin dato,,azul,2,2,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-05-07,unisex,buzo con capucha,otra o sin dato,M,azul,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-07,niños,short,Kappahl,122,azul,3,3,no,no,no,verano,sin dato,poliéster,menos de 50,exportación
+2024-05-07,mujer,suéter,Kappahl,,blanco,3,3,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2024-05-07,mujer,remera,otra o sin dato,S,marrón,3,4,leves,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-07,hombre,short,otra o sin dato,L,beige,2,4,fuertes,no,no,todo el año,sin dato,nylon,menos de 50,exportación
+2024-05-14,niños,suéter,Kappahl,146,azul,3,4,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-14,mujer,remera,otra o sin dato,XL,rosa,5,5,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2024-05-14,mujer,campera,otra o sin dato,,gris,1,5,fuertes,fuertes,no,todo el año,sin dato,algodón,menos de 50,otro
+2024-05-15,niños,remera,otra o sin dato,,negro,2,5,leves,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2024-05-17,unisex,suéter,otra o sin dato,M,azul,4,3,no,no,no,todo el año,otro,lana,menos de 50,reciclaje
+2024-05-17,mujer,musculosa,otra o sin dato,XL,blanco,4,5,leves,no,no,todo el año,animal print,algodón,menos de 50,exportación
+2024-05-17,mujer,pantalón,otra o sin dato,,blanco,4,4,no,leves,no,todo el año,otro,otro o sin dato,menos de 50,exportación
+2024-05-17,mujer,musculosa,otra o sin dato,S,blanco,2,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reciclaje
+2024-05-17,mujer,cárdigan,Esprit,34,rosa,4,5,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-20,mujer,vestido,otra o sin dato,38,blanco,4,5,no,no,no,todo el año,otro,poliéster,50 a 100,exportación
+2024-05-20,mujer,jean,otra o sin dato,,azul,5,3,no,no,no,todo el año,sin dato,algodón,menos de 50,reventa
+2024-05-20,mujer,remera,otra o sin dato,L,blanco,4,5,leves,no,no,todo el año,brillos,otro o sin dato,menos de 50,exportación
+2024-05-20,niños,calzas,otra o sin dato,110,negro,3,4,leves,no,no,todo el año,sin dato,poliéster,menos de 50,exportación
+2024-05-20,niños,top,H&M,134,negro,3,4,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-21,mujer,musculosa,otra o sin dato,M,azul,2,3,no,no,no,todo el año,otro,algodón,menos de 50,reciclaje
+2024-05-21,mujer,pantalón,otra o sin dato,L,violeta,5,5,no,no,no,invierno,sin dato,poliéster,50 a 100,reventa
+2024-05-21,mujer,remera,otra o sin dato,L,azul,3,4,no,no,no,todo el año,floreado,poliéster,50 a 100,reventa
+2024-05-22,hombre,camisa,otra o sin dato,XL,marrón,4,5,no,no,no,todo el año,a cuadros,algodón,menos de 50,reventa
+2024-05-23,mujer,pantalón,otra o sin dato,,rojo,4,5,no,no,leves,todo el año,otro,nylon,menos de 50,reventa
+2024-05-27,unisex,suéter,H&M,XS,blanco,3,4,no,no,no,todo el año,sin dato,algodón,50 a 100,reventa
+2024-05-28,mujer,top,otra o sin dato,XS,negro,4,5,no,no,no,todo el año,encaje,nylon,menos de 50,exportación
+2024-05-28,mujer,Night gown,otra o sin dato,44,azul,1,4,leves,fuertes,no,todo el año,otro,algodón,menos de 50,otro
+2024-05-28,mujer,vestido,H&M,38,blanco,3,4,no,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-28,mujer,Night gown,otra o sin dato,,rosa,4,5,no,no,leves,todo el año,animal print,algodón,menos de 50,exportación
+2024-05-28,mujer,campera,otra o sin dato,S,naranja,4,4,leves,no,no,todo el año,con logo,poliéster,menos de 50,exportación
+2024-05-28,mujer,jean,Lindex,,azul,5,5,no,no,no,todo el año,otro,algodón,50 a 100,reventa
+2024-05-28,mujer,short,Lager 157,S,azul,5,5,no,no,no,todo el año,geométrico,poliéster,menos de 50,reventa
+2024-05-29,mujer,jean,otra o sin dato,38,azul,4,5,no,leves,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-05-29,hombre,camisa,otra o sin dato,34,azul,3,5,no,no,no,todo el año,a cuadros,algodón,50 a 100,reventa
+2024-05-29,mujer,musculosa,H&M,M,negro,5,5,no,no,no,todo el año,bordado,otro o sin dato,50 a 100,reventa
+2024-05-29,hombre,pantalón,otra o sin dato,,negro,3,5,no,no,no,sin dato,otro,poliéster,menos de 50,exportación
+2024-05-29,niños,remera,otra o sin dato,,rojo,4,4,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-29,mujer,musculosa,otra o sin dato,S,blanco,5,5,no,no,no,todo el año,animal print,otro o sin dato,50 a 100,reventa
+2024-05-29,mujer,remera,Kappahl,M,blanco,4,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-29,mujer,campera,otra o sin dato,M,negro,4,5,no,no,no,todo el año,con logo,poliéster,menos de 50,reventa
+2024-05-29,mujer,pantalón,otra o sin dato,40,rosa,3,4,no,no,no,todo el año,sin dato,poliéster,menos de 50,reventa
+2024-05-29,niños,pantalón,Lindex,164,beige,4,5,no,no,no,todo el año,sin dato,algodón,menos de 50,exportación
+2024-05-30,mujer,vestido,otra o sin dato,L,negro,1,1,no,no,no,verano,otro,algodón,menos de 50,reciclaje
+2024-05-30,mujer,musculosa,H&M,L,gris,3,5,no,leves,no,todo el año,sin dato,algodón,menos de 50,otro
+2024-05-30,mujer,campera,otra o sin dato,S,azul,4,4,leves,no,no,todo el año,otro,poliéster,menos de 50,exportación
+2024-05-30,mujer,blusa,Lindex,S,azul,3,5,leves,no,no,sin dato,sin dato,poliéster,menos de 50,reciclaje
+2024-05-30,mujer,vestido,H&M,S,rojo,5,5,no,no,no,todo el año,otro,poliéster,100 o más,reventa
+2024-05-30,mujer,pantalón,otra o sin dato,170,gris,3,1,no,no,no,todo el año,otro,algodón,menos de 50,otro
+2024-05-30,niños,vestido,Kappahl,158,blanco,5,5,no,no,no,todo el año,otro,algodón,100 o más,reventa
+2024-05-30,mujer,jean,otra o sin dato,L,gris,5,5,no,no,no,todo el año,con logo,algodón,50 a 100,reventa
+2024-05-30,mujer,top,otra o sin dato,M,negro,5,5,no,no,no,todo el año,floreado,viscosa,50 a 100,reventa
+2024-05-30,hombre,jean,otra o sin dato,,gris,1,5,no,fuertes,no,todo el año,con logo,algodón,menos de 50,exportación
+2024-05-30,mujer,camisa,Kappahl,S,rojo,4,5,leves,no,no,todo el año,otro,algodón,menos de 50,exportación
+2024-05-30,mujer,cárdigan,otra o sin dato,,violeta,4,4,no,no,no,todo el año,otro,poliéster,menos de 50,reventa
+2024-05-30,mujer,pantalón,otra o sin dato,M,naranja,4,5,no,no,no,todo el año,otro,algodón,menos de 50,reventa
