@@ -16,6 +16,9 @@ on:
         description: Open a pull request with the outputs (otherwise they're only uploaded as an artifact)
         type: boolean
         default: true
+      cell_timeout:
+        description: Seconds a single cell may run
+        default: "3600"
 
 permissions:
   contents: write
@@ -47,7 +50,7 @@ jobs:
           for nb in ${{ inputs.notebooks || 'examples/*.ipynb' }}; do
             echo "::group::$nb"
             if uv run jupyter nbconvert --to notebook --execute --inplace \
-                 --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3 "$nb"; then
+                 --ExecutePreprocessor.timeout=${{ inputs.cell_timeout || '3600' }} --ExecutePreprocessor.kernel_name=python3 "$nb"; then
               echo "ran $nb"
               uv run jupyter nbconvert --to html "$nb" --output-dir notebook-html
             else
@@ -64,8 +67,7 @@ jobs:
           path: |
             examples/*.ipynb
             notebook-html/
-      - name: Open a pull request
-        if: ${{ inputs.open_pr != false }}
+      - name: Push the outputs to a branch, and open a pull request if asked
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -75,8 +77,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git add examples/*.ipynb
+          if [ "${{ inputs.open_pr }}" = "false" ]; then git add -f notebook-html; fi   # HTML only on review branches
           git commit -m "Notebooks: outputs from run ${{ github.run_id }} (${{ github.ref_name }})"
           git push origin "$branch"
+          echo "Outputs on branch $branch" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "${{ inputs.open_pr }}" = "false" ]; then exit 0; fi
           gh pr create --base main --head "$branch" \
             --title "Notebooks: outputs from ${{ github.ref_name }}" \
             --body "The notebooks in examples/ executed on CPU with the real models by [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Only outputs change."
