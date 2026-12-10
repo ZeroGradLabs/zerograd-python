@@ -12,7 +12,6 @@ holdout, and the best one (the champion) answers. It runs on the user's machine 
 
 ```bash
 pip install zerograd              # every commercial-use model, Python 3.10+ (Kumo-Tabular needs 3.11+)
-pip install "zerograd[mcp]"       # adds the MCP server
 ```
 
 ```python
@@ -70,18 +69,6 @@ in the environment; pass `remote=False` to stay local.
 Errors are typed (`ValidationError`, `NotFoundError`, `LimitError`, `AuthError`, `RunFailedError`, all
 `ZeroGradError`), and their message says what to change, for example which columns are missing.
 
-### MCP
-
-If the user wants ZeroGrad as tools rather than code:
-
-```bash
-pip install "zerograd[mcp]"
-claude mcp add zerograd -- zerograd-mcp
-```
-
-Any MCP client works with the same command over stdio. The tools pass file paths, not rows, and save capabilities
-in `~/.zerograd/capabilities` (`ZEROGRAD_HOME` moves it). Those are regular `.zg` files that `zerograd.load()` opens.
-
 ## Working on this repo
 
 ```bash
@@ -104,7 +91,6 @@ CI runs `ruff check .` and `pytest -q` on Python 3.10 to 3.13, plus `uv build` a
 | `zerograd/unsupervised/` | Anomalies, imputation, synthetic data, clustering |
 | `zerograd/estimators.py` | scikit-learn estimators |
 | `zerograd/privacy.py` | Personal-data scan and `Vault` |
-| `zerograd/mcp_server.py` | The `zerograd-mcp` server. `read_docs` serves README.md and MODELS.md from the installed wheel |
 | `zerograd/weights.py`, `zerograd/install.py` | Weight downloads and cache, fixed install recipes |
 | `tests/` | `conftest.py` registers toy models (`toy_models` fixture) so tests never need real weights |
 | `examples/` | Notebooks; commit them without outputs (`scripts/clean_notebook_outputs.py`) |

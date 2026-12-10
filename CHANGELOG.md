@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+* **The MCP server is no longer part of the SDK.** `zerograd-mcp` and the `mcp` extra's dependency are gone; the
+  extra stays, empty, so old install commands still work. Agents keep using ZeroGrad through the Python API, with
+  [AGENTS.md](AGENTS.md) and [llms.txt](https://zerograd.dev/llms.txt). Versions up to 0.3.x still ship the server
+  under the same license.
+
 ## 0.3.0 (2026-12-01)
 
 * **Every commercial model in the base install.** `pip install zerograd` now brings Mitra-v2, TabDPT, Kumo-Tabular
