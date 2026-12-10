@@ -90,7 +90,6 @@ Open source under Apache 2.0. Try it without installing anything, in Colab:
 
 ```bash
 pip install zerograd                  # the local engine and every commercial-use model
-pip install "zerograd[mcp]"           # adds the MCP server for agents
 ```
 
 That one install brings TabPFN v2, TabICLv2, Mitra-v2, TabDPT, Kumo-Tabular (Python 3.11+) and Inpriora, and all of
@@ -192,36 +191,10 @@ Everything below is explained, with code, in the [docs](https://zerograd.dev/doc
 * **Bring your own model:** `zerograd.register_estimator("hgb", HistGradientBoostingClassifier())` puts any estimator with `fit` and `predict_proba` (or `predict`, for regression) in the championship: scikit-learn, XGBoost, LightGBM, CatBoost or your own class. For a full adapter with license and weights, use `zerograd.register_model`.
 * **[The ZeroGrad platform](https://zerograd.dev/docs#platform):** with `remote=True` the same code runs on the platform (private preview), with versions, scheduled championships, monitoring and batch pipelines.
 
-## Use it from an agent (MCP)
+## Use it from an agent
 
-ZeroGrad ships an [MCP](https://modelcontextprotocol.io) server, so Claude Code, Cursor, Codex or any MCP client can
-create capabilities and predict with plain language. It runs on your machine: nothing is uploaded.
-
-```bash
-pip install "zerograd[mcp]"
-claude mcp add zerograd -- zerograd-mcp      # or, with no install: claude mcp add zerograd -- uvx --from "zerograd[mcp]" zerograd-mcp
-```
-
-Other clients take the same command (`zerograd-mcp`, stdio). Then ask, for example: *"Predict churn in
-customers.csv and tell me which columns matter."*
-
-| Tool | What it does |
-| --- | --- |
-| `inspect_data` | Columns, a likely target and columns that look like personal data, from a CSV or Parquet file. |
-| `create_capability` | Runs the championship on the labeled rows and saves the capability by name. |
-| `list_capabilities` | The capabilities saved on this machine, with champion and score. |
-| `evaluate_capability` | Leaderboard, baselines and the classification report. |
-| `predict` | Writes predictions next to the input file and returns a summary; or up to 100 rows inline. |
-| `explain` | Column importance on rows with the target. |
-| `optimize_threshold` | The score cut of a yes/no capability from the cost of a false alarm and of a miss. |
-| `list_models` | Models, licenses and what is installed. |
-| `read_docs` | This README and the API reference of the installed version, offline, for anything the tools do not cover. |
-
-The agent passes file paths, not rows, so big tables never go through its context. Capabilities are saved in
-`~/.zerograd/capabilities` (`ZEROGRAD_HOME` moves it) and are the same files as `cap.save()`.
-
-If your agent writes code with the SDK instead, [AGENTS.md](AGENTS.md) has what it should know, and the docs are at
-[zerograd.dev/llms.txt](https://zerograd.dev/llms.txt) in Markdown.
+Coding agents (Claude Code, Codex, Cursor) can write the code for you. [AGENTS.md](AGENTS.md) has what they should
+know, and the docs are at [zerograd.dev/llms.txt](https://zerograd.dev/llms.txt) in Markdown.
 
 ## Licenses and attribution
 
